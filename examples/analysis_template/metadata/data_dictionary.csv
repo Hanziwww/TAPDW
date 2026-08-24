@@ -1,0 +1,1078 @@
+﻿table_name,column_order,column_name,data_type,nullable,key_candidate,description,access_tier
+anesthesia_timeline,1,timeline_event_id,VARCHAR,1,1,timeline event id,controlled
+anesthesia_timeline,2,encounter_id,VARCHAR,1,1,encounter id,controlled
+anesthesia_timeline,3,source_record_key,VARCHAR,1,0,source record key,controlled
+anesthesia_timeline,4,event_text,VARCHAR,1,0,event text,controlled
+anesthesia_timeline,5,event_type,VARCHAR,1,0,event type,controlled
+anesthesia_timeline,6,start_time,VARCHAR,1,0,start time,controlled
+anesthesia_timeline,7,end_time,VARCHAR,1,0,end time,controlled
+anesthesia_timeline,8,value_raw,VARCHAR,1,0,value raw,controlled
+anesthesia_timeline,9,value_numeric,DOUBLE,1,0,value numeric,controlled
+anesthesia_timeline,10,unit,VARCHAR,1,0,unit,controlled
+anesthesia_timeline,11,route,VARCHAR,1,0,route,controlled
+anesthesia_timeline,12,dose_raw,VARCHAR,1,0,dose raw,controlled
+anesthesia_timeline,13,dose_value,DOUBLE,1,0,dose value,controlled
+anesthesia_timeline,14,dose_unit,VARCHAR,1,0,dose unit,controlled
+anesthesia_timeline,15,rate_raw,VARCHAR,1,0,rate raw,controlled
+anesthesia_timeline,16,rate_value,DOUBLE,1,0,rate value,controlled
+anesthesia_timeline,17,rate_unit,VARCHAR,1,0,rate unit,controlled
+anesthesia_timeline,18,concentration_raw,VARCHAR,1,0,concentration raw,controlled
+anesthesia_timeline,19,concentration_value,DOUBLE,1,0,concentration value,controlled
+anesthesia_timeline,20,concentration_unit,VARCHAR,1,0,concentration unit,controlled
+anesthesia_timeline,21,evidence_ids_json,VARCHAR,1,0,evidence ids json,controlled
+case_packets,1,packet_id,VARCHAR,1,1,packet id,controlled
+case_packets,2,patient_id,VARCHAR,1,1,patient id,controlled
+case_packets,3,year,BIGINT,1,0,year,controlled
+case_packets,4,acquisition_batch,VARCHAR,1,0,acquisition batch,controlled
+case_packets,5,source_count,BIGINT,1,0,source count,controlled
+case_packets,6,xls_count,BIGINT,1,0,xls count,controlled
+case_packets,7,pdf_count,BIGINT,1,0,pdf count,controlled
+case_packets,8,image_count,BIGINT,1,0,image count,controlled
+case_packets,9,roles_json,VARCHAR,1,0,roles json,controlled
+case_packets,10,packet_status,VARCHAR,1,0,packet status,controlled
+case_packets,11,created_at,VARCHAR,1,0,created at,controlled
+clinical_concept_codebook,1,concept_map_id,VARCHAR,1,1,concept map id,controlled
+clinical_concept_codebook,2,domain,VARCHAR,1,0,domain,controlled
+clinical_concept_codebook,3,source_term_hash,VARCHAR,1,0,source term hash,controlled
+clinical_concept_codebook,4,source_term,VARCHAR,1,0,source term,controlled
+clinical_concept_codebook,5,canonical_code,VARCHAR,1,0,canonical code,controlled
+clinical_concept_codebook,6,canonical_label,VARCHAR,1,0,canonical label,controlled
+clinical_concept_codebook,7,canonical_unit,VARCHAR,1,0,canonical unit,controlled
+clinical_concept_codebook,8,mapping_method,VARCHAR,1,0,mapping method,controlled
+clinical_concept_codebook,9,mapping_confidence,DOUBLE,1,0,mapping confidence,controlled
+clinical_concept_codebook,10,mapping_status,VARCHAR,1,0,mapping status,controlled
+clinical_concept_codebook,11,mapping_version,VARCHAR,1,0,mapping version,controlled
+clinical_concept_codebook,12,model_name,VARCHAR,1,0,model name,controlled
+clinical_concept_codebook,13,cache_key,VARCHAR,1,0,cache key,controlled
+clinical_concept_codebook,14,created_at,VARCHAR,1,0,created at,controlled
+clinical_events,1,clinical_event_id,VARCHAR,1,1,clinical event id,controlled
+clinical_events,2,encounter_id,VARCHAR,1,1,encounter id,controlled
+clinical_events,3,source_record_key,VARCHAR,1,0,source record key,controlled
+clinical_events,4,category,VARCHAR,1,0,category,controlled
+clinical_events,5,event_text,VARCHAR,1,0,event text,controlled
+clinical_events,6,start_time,VARCHAR,1,0,start time,controlled
+clinical_events,7,end_time,VARCHAR,1,0,end time,controlled
+clinical_events,8,value_raw,VARCHAR,1,0,value raw,controlled
+clinical_events,9,value_numeric,DOUBLE,1,0,value numeric,controlled
+clinical_events,10,unit,VARCHAR,1,0,unit,controlled
+clinical_events,11,route,VARCHAR,1,0,route,controlled
+clinical_events,12,dose_raw,VARCHAR,1,0,dose raw,controlled
+clinical_events,13,dose_value,DOUBLE,1,0,dose value,controlled
+clinical_events,14,dose_unit,VARCHAR,1,0,dose unit,controlled
+clinical_events,15,rate_raw,VARCHAR,1,0,rate raw,controlled
+clinical_events,16,rate_value,DOUBLE,1,0,rate value,controlled
+clinical_events,17,rate_unit,VARCHAR,1,0,rate unit,controlled
+clinical_events,18,evidence_ids_json,VARCHAR,1,0,evidence ids json,controlled
+clinical_review_queue,1,review_id,VARCHAR,1,1,review id,controlled
+clinical_review_queue,2,encounter_id,VARCHAR,1,1,encounter id,controlled
+clinical_review_queue,3,review_type,VARCHAR,1,0,review type,controlled
+clinical_review_queue,4,field_name,VARCHAR,1,0,field name,controlled
+clinical_review_queue,5,canonical_administration_id,VARCHAR,1,1,canonical administration id,controlled
+clinical_review_queue,6,current_value,VARCHAR,1,0,current value,controlled
+clinical_review_queue,7,registry_value,VARCHAR,1,0,registry value,controlled
+clinical_review_queue,8,chart_value,VARCHAR,1,0,chart value,controlled
+clinical_review_queue,9,difference_minutes,DOUBLE,1,0,difference minutes,controlled
+clinical_review_queue,10,reason_code,VARCHAR,1,0,reason code,controlled
+clinical_review_queue,11,provisional_action,VARCHAR,1,0,provisional action,controlled
+clinical_review_queue,12,resolution_status,VARCHAR,1,0,resolution status,controlled
+clinical_review_queue,13,reviewer_decision,VARCHAR,1,0,reviewer decision,controlled
+clinical_review_queue,14,custom_value,VARCHAR,1,0,custom value,controlled
+clinical_review_queue,15,source_evidence_ids_json,JSON,1,0,source evidence ids json,controlled
+clinical_review_queue,16,created_at,VARCHAR,1,0,created at,controlled
+clinical_review_queue,17,updated_at,VARCHAR,1,0,updated at,controlled
+derived_features_long,1,derived_feature_id,VARCHAR,1,1,derived feature id,controlled
+derived_features_long,2,encounter_id,VARCHAR,1,1,encounter id,controlled
+derived_features_long,3,feature_definition_id,VARCHAR,1,1,feature definition id,controlled
+derived_features_long,4,feature_name,VARCHAR,1,0,feature name,controlled
+derived_features_long,5,window_name,VARCHAR,1,0,window name,controlled
+derived_features_long,6,value_type,VARCHAR,1,0,value type,controlled
+derived_features_long,7,value_numeric,DOUBLE,1,0,value numeric,controlled
+derived_features_long,8,value_boolean,BOOLEAN,1,0,value boolean,controlled
+derived_features_long,9,value_text,VARCHAR,1,0,value text,controlled
+derived_features_long,10,unit,VARCHAR,1,0,unit,controlled
+derived_features_long,11,eligible,BOOLEAN,1,0,eligible,controlled
+derived_features_long,12,missing_reason,VARCHAR,1,0,missing reason,controlled
+derived_features_long,13,quality_flag,VARCHAR,1,0,quality flag,controlled
+derived_features_long,14,observed_minutes,DOUBLE,1,0,observed minutes,controlled
+derived_features_long,15,coverage_fraction,DOUBLE,1,0,coverage fraction,controlled
+derived_features_long,16,source_count,INTEGER,1,0,source count,controlled
+derived_features_long,17,evidence_ids_json,JSON,1,0,evidence ids json,controlled
+derived_features_long,18,calculated_at,VARCHAR,1,0,calculated at,controlled
+diagnoses,1,diagnosis_id,VARCHAR,1,1,diagnosis id,controlled
+diagnoses,2,encounter_id,VARCHAR,1,1,encounter id,controlled
+diagnoses,3,source_record_key,VARCHAR,1,0,source record key,controlled
+diagnoses,4,diagnosis_text,VARCHAR,1,0,diagnosis text,controlled
+diagnoses,5,diagnosis_type,VARCHAR,1,0,diagnosis type,controlled
+diagnoses,6,evidence_ids_json,VARCHAR,1,0,evidence ids json,controlled
+encounter_features,1,encounter_id,VARCHAR,1,1,encounter id,controlled
+encounter_features,2,patient_id,VARCHAR,1,1,patient id,controlled
+encounter_features,3,steward_score,DOUBLE,1,0,steward score,controlled
+encounter_features,4,steward_admission_score,DOUBLE,1,0,steward admission score,controlled
+encounter_features,5,steward_discharge_score,DOUBLE,1,0,steward discharge score,controlled
+encounter_features,6,vas_score,DOUBLE,1,0,vas score,controlled
+encounter_features,7,vas_admission_score,DOUBLE,1,0,vas admission score,controlled
+encounter_features,8,vas_discharge_score,DOUBLE,1,0,vas discharge score,controlled
+encounter_features,9,pacu_admission_temperature_c,DOUBLE,1,0,pacu admission temperature c,controlled
+encounter_features,10,procedure_category,VARCHAR,1,0,procedure category,controlled
+encounter_features,11,surgical_approach,VARCHAR,1,0,surgical approach,controlled
+encounter_features,12,resection_extent,VARCHAR,1,0,resection extent,controlled
+encounter_features,13,procedure_laterality,VARCHAR,1,0,procedure laterality,controlled
+encounter_features,14,surgical_position,VARCHAR,1,0,surgical position,controlled
+encounter_features,15,diagnosis_group,VARCHAR,1,0,diagnosis group,controlled
+encounter_features,16,surgeon_count,BIGINT,1,0,surgeon count,controlled
+encounter_features,17,assistant_surgeon_count,BIGINT,1,0,assistant surgeon count,controlled
+encounter_features,18,anesthesiologist_count,BIGINT,1,0,anesthesiologist count,controlled
+encounter_features,19,anesthesia_support_count,BIGINT,1,0,anesthesia support count,controlled
+encounter_features,20,scrub_nurse_count,BIGINT,1,0,scrub nurse count,controlled
+encounter_features,21,circulating_nurse_count,BIGINT,1,0,circulating nurse count,controlled
+encounter_features,22,recovery_staff_count,BIGINT,1,0,recovery staff count,controlled
+encounter_features,23,total_team_count,BIGINT,1,0,total team count,controlled
+encounter_features,24,crystalloid_total_ml,DOUBLE,1,0,crystalloid total ml,controlled
+encounter_features,25,colloid_total_ml,DOUBLE,1,0,colloid total ml,controlled
+encounter_features,26,urine_output_total_ml,DOUBLE,1,0,urine output total ml,controlled
+encounter_features,27,blood_loss_total_ml,DOUBLE,1,0,blood loss total ml,controlled
+encounter_features,28,red_blood_cells_total_ml,DOUBLE,1,0,red blood cells total ml,controlled
+encounter_features,29,red_blood_cells_total_units,DOUBLE,1,0,red blood cells total units,controlled
+encounter_features,30,plasma_total_ml,DOUBLE,1,0,plasma total ml,controlled
+encounter_features,31,plasma_total_units,DOUBLE,1,0,plasma total units,controlled
+encounter_features,32,platelets_total_ml,DOUBLE,1,0,platelets total ml,controlled
+encounter_features,33,platelets_total_units,DOUBLE,1,0,platelets total units,controlled
+encounter_features,34,cryoprecipitate_total_ml,DOUBLE,1,0,cryoprecipitate total ml,controlled
+encounter_features,35,cryoprecipitate_total_units,DOUBLE,1,0,cryoprecipitate total units,controlled
+encounter_features,36,autologous_blood_total_ml,DOUBLE,1,0,autologous blood total ml,controlled
+encounter_features,37,autologous_blood_total_units,DOUBLE,1,0,autologous blood total units,controlled
+encounter_features,38,total_input_ml,DOUBLE,1,0,total input ml,controlled
+encounter_features,39,total_output_ml,DOUBLE,1,0,total output ml,controlled
+encounter_features,40,net_fluid_balance_ml,DOUBLE,1,0,net fluid balance ml,controlled
+encounter_features,41,total_input_calculation_method,VARCHAR,1,0,total input calculation method,controlled
+encounter_features,42,total_output_calculation_method,VARCHAR,1,0,total output calculation method,controlled
+encounter_features,43,explicit_vs_component_input_difference_ml,DOUBLE,1,0,explicit vs component input difference ml,controlled
+encounter_features,44,explicit_vs_component_output_difference_ml,DOUBLE,1,0,explicit vs component output difference ml,controlled
+encounter_features,45,map_min_anesthesia_window,DOUBLE,1,0,map min anesthesia window,controlled
+encounter_features,46,map_max_anesthesia_window,DOUBLE,1,0,map max anesthesia window,controlled
+encounter_features,47,map_mean_anesthesia_window,DOUBLE,1,0,map mean anesthesia window,controlled
+encounter_features,48,map_median_anesthesia_window,DOUBLE,1,0,map median anesthesia window,controlled
+encounter_features,49,map_std_anesthesia_window,DOUBLE,1,0,map std anesthesia window,controlled
+encounter_features,50,map_p05_anesthesia_window,DOUBLE,1,0,map p05 anesthesia window,controlled
+encounter_features,51,map_p95_anesthesia_window,DOUBLE,1,0,map p95 anesthesia window,controlled
+encounter_features,52,map_valid_measurement_count_anesthesia_window,BIGINT,1,0,map valid measurement count anesthesia window,controlled
+encounter_features,53,map_observed_minutes_anesthesia_window,DOUBLE,1,0,map observed minutes anesthesia window,controlled
+encounter_features,54,map_coverage_fraction_anesthesia_window,DOUBLE,1,0,map coverage fraction anesthesia window,controlled
+encounter_features,55,map_min_monitor_window,DOUBLE,1,0,map min monitor window,controlled
+encounter_features,56,map_max_monitor_window,DOUBLE,1,0,map max monitor window,controlled
+encounter_features,57,map_mean_monitor_window,DOUBLE,1,0,map mean monitor window,controlled
+encounter_features,58,map_median_monitor_window,DOUBLE,1,0,map median monitor window,controlled
+encounter_features,59,map_std_monitor_window,DOUBLE,1,0,map std monitor window,controlled
+encounter_features,60,map_p05_monitor_window,DOUBLE,1,0,map p05 monitor window,controlled
+encounter_features,61,map_p95_monitor_window,DOUBLE,1,0,map p95 monitor window,controlled
+encounter_features,62,map_valid_measurement_count_monitor_window,BIGINT,1,0,map valid measurement count monitor window,controlled
+encounter_features,63,map_observed_minutes_monitor_window,DOUBLE,1,0,map observed minutes monitor window,controlled
+encounter_features,64,map_coverage_fraction_monitor_window,DOUBLE,1,0,map coverage fraction monitor window,controlled
+encounter_features,65,sbp_min_anesthesia_window,DOUBLE,1,0,sbp min anesthesia window,controlled
+encounter_features,66,sbp_max_anesthesia_window,DOUBLE,1,0,sbp max anesthesia window,controlled
+encounter_features,67,sbp_mean_anesthesia_window,DOUBLE,1,0,sbp mean anesthesia window,controlled
+encounter_features,68,sbp_median_anesthesia_window,DOUBLE,1,0,sbp median anesthesia window,controlled
+encounter_features,69,sbp_std_anesthesia_window,DOUBLE,1,0,sbp std anesthesia window,controlled
+encounter_features,70,sbp_p05_anesthesia_window,DOUBLE,1,0,sbp p05 anesthesia window,controlled
+encounter_features,71,sbp_p95_anesthesia_window,DOUBLE,1,0,sbp p95 anesthesia window,controlled
+encounter_features,72,sbp_valid_measurement_count_anesthesia_window,BIGINT,1,0,sbp valid measurement count anesthesia window,controlled
+encounter_features,73,sbp_observed_minutes_anesthesia_window,DOUBLE,1,0,sbp observed minutes anesthesia window,controlled
+encounter_features,74,sbp_coverage_fraction_anesthesia_window,DOUBLE,1,0,sbp coverage fraction anesthesia window,controlled
+encounter_features,75,sbp_min_monitor_window,DOUBLE,1,0,sbp min monitor window,controlled
+encounter_features,76,sbp_max_monitor_window,DOUBLE,1,0,sbp max monitor window,controlled
+encounter_features,77,sbp_mean_monitor_window,DOUBLE,1,0,sbp mean monitor window,controlled
+encounter_features,78,sbp_median_monitor_window,DOUBLE,1,0,sbp median monitor window,controlled
+encounter_features,79,sbp_std_monitor_window,DOUBLE,1,0,sbp std monitor window,controlled
+encounter_features,80,sbp_p05_monitor_window,DOUBLE,1,0,sbp p05 monitor window,controlled
+encounter_features,81,sbp_p95_monitor_window,DOUBLE,1,0,sbp p95 monitor window,controlled
+encounter_features,82,sbp_valid_measurement_count_monitor_window,BIGINT,1,0,sbp valid measurement count monitor window,controlled
+encounter_features,83,sbp_observed_minutes_monitor_window,DOUBLE,1,0,sbp observed minutes monitor window,controlled
+encounter_features,84,sbp_coverage_fraction_monitor_window,DOUBLE,1,0,sbp coverage fraction monitor window,controlled
+encounter_features,85,dbp_min_anesthesia_window,DOUBLE,1,0,dbp min anesthesia window,controlled
+encounter_features,86,dbp_max_anesthesia_window,DOUBLE,1,0,dbp max anesthesia window,controlled
+encounter_features,87,dbp_mean_anesthesia_window,DOUBLE,1,0,dbp mean anesthesia window,controlled
+encounter_features,88,dbp_median_anesthesia_window,DOUBLE,1,0,dbp median anesthesia window,controlled
+encounter_features,89,dbp_std_anesthesia_window,DOUBLE,1,0,dbp std anesthesia window,controlled
+encounter_features,90,dbp_p05_anesthesia_window,DOUBLE,1,0,dbp p05 anesthesia window,controlled
+encounter_features,91,dbp_p95_anesthesia_window,DOUBLE,1,0,dbp p95 anesthesia window,controlled
+encounter_features,92,dbp_valid_measurement_count_anesthesia_window,BIGINT,1,0,dbp valid measurement count anesthesia window,controlled
+encounter_features,93,dbp_observed_minutes_anesthesia_window,DOUBLE,1,0,dbp observed minutes anesthesia window,controlled
+encounter_features,94,dbp_coverage_fraction_anesthesia_window,DOUBLE,1,0,dbp coverage fraction anesthesia window,controlled
+encounter_features,95,dbp_min_monitor_window,DOUBLE,1,0,dbp min monitor window,controlled
+encounter_features,96,dbp_max_monitor_window,DOUBLE,1,0,dbp max monitor window,controlled
+encounter_features,97,dbp_mean_monitor_window,DOUBLE,1,0,dbp mean monitor window,controlled
+encounter_features,98,dbp_median_monitor_window,DOUBLE,1,0,dbp median monitor window,controlled
+encounter_features,99,dbp_std_monitor_window,DOUBLE,1,0,dbp std monitor window,controlled
+encounter_features,100,dbp_p05_monitor_window,DOUBLE,1,0,dbp p05 monitor window,controlled
+encounter_features,101,dbp_p95_monitor_window,DOUBLE,1,0,dbp p95 monitor window,controlled
+encounter_features,102,dbp_valid_measurement_count_monitor_window,BIGINT,1,0,dbp valid measurement count monitor window,controlled
+encounter_features,103,dbp_observed_minutes_monitor_window,DOUBLE,1,0,dbp observed minutes monitor window,controlled
+encounter_features,104,dbp_coverage_fraction_monitor_window,DOUBLE,1,0,dbp coverage fraction monitor window,controlled
+encounter_features,105,heart_rate_min_anesthesia_window,DOUBLE,1,0,heart rate min anesthesia window,controlled
+encounter_features,106,heart_rate_max_anesthesia_window,DOUBLE,1,0,heart rate max anesthesia window,controlled
+encounter_features,107,heart_rate_mean_anesthesia_window,DOUBLE,1,0,heart rate mean anesthesia window,controlled
+encounter_features,108,heart_rate_median_anesthesia_window,DOUBLE,1,0,heart rate median anesthesia window,controlled
+encounter_features,109,heart_rate_std_anesthesia_window,DOUBLE,1,0,heart rate std anesthesia window,controlled
+encounter_features,110,heart_rate_p05_anesthesia_window,DOUBLE,1,0,heart rate p05 anesthesia window,controlled
+encounter_features,111,heart_rate_p95_anesthesia_window,DOUBLE,1,0,heart rate p95 anesthesia window,controlled
+encounter_features,112,heart_rate_valid_measurement_count_anesthesia_window,BIGINT,1,0,heart rate valid measurement count anesthesia window,controlled
+encounter_features,113,heart_rate_observed_minutes_anesthesia_window,DOUBLE,1,0,heart rate observed minutes anesthesia window,controlled
+encounter_features,114,heart_rate_coverage_fraction_anesthesia_window,DOUBLE,1,0,heart rate coverage fraction anesthesia window,controlled
+encounter_features,115,heart_rate_min_monitor_window,DOUBLE,1,0,heart rate min monitor window,controlled
+encounter_features,116,heart_rate_max_monitor_window,DOUBLE,1,0,heart rate max monitor window,controlled
+encounter_features,117,heart_rate_mean_monitor_window,DOUBLE,1,0,heart rate mean monitor window,controlled
+encounter_features,118,heart_rate_median_monitor_window,DOUBLE,1,0,heart rate median monitor window,controlled
+encounter_features,119,heart_rate_std_monitor_window,DOUBLE,1,0,heart rate std monitor window,controlled
+encounter_features,120,heart_rate_p05_monitor_window,DOUBLE,1,0,heart rate p05 monitor window,controlled
+encounter_features,121,heart_rate_p95_monitor_window,DOUBLE,1,0,heart rate p95 monitor window,controlled
+encounter_features,122,heart_rate_valid_measurement_count_monitor_window,BIGINT,1,0,heart rate valid measurement count monitor window,controlled
+encounter_features,123,heart_rate_observed_minutes_monitor_window,DOUBLE,1,0,heart rate observed minutes monitor window,controlled
+encounter_features,124,heart_rate_coverage_fraction_monitor_window,DOUBLE,1,0,heart rate coverage fraction monitor window,controlled
+encounter_features,125,spo2_min_anesthesia_window,DOUBLE,1,0,spo2 min anesthesia window,controlled
+encounter_features,126,spo2_max_anesthesia_window,DOUBLE,1,0,spo2 max anesthesia window,controlled
+encounter_features,127,spo2_mean_anesthesia_window,DOUBLE,1,0,spo2 mean anesthesia window,controlled
+encounter_features,128,spo2_median_anesthesia_window,DOUBLE,1,0,spo2 median anesthesia window,controlled
+encounter_features,129,spo2_std_anesthesia_window,DOUBLE,1,0,spo2 std anesthesia window,controlled
+encounter_features,130,spo2_p05_anesthesia_window,DOUBLE,1,0,spo2 p05 anesthesia window,controlled
+encounter_features,131,spo2_p95_anesthesia_window,DOUBLE,1,0,spo2 p95 anesthesia window,controlled
+encounter_features,132,spo2_valid_measurement_count_anesthesia_window,BIGINT,1,0,spo2 valid measurement count anesthesia window,controlled
+encounter_features,133,spo2_observed_minutes_anesthesia_window,DOUBLE,1,0,spo2 observed minutes anesthesia window,controlled
+encounter_features,134,spo2_coverage_fraction_anesthesia_window,DOUBLE,1,0,spo2 coverage fraction anesthesia window,controlled
+encounter_features,135,spo2_min_monitor_window,DOUBLE,1,0,spo2 min monitor window,controlled
+encounter_features,136,spo2_max_monitor_window,DOUBLE,1,0,spo2 max monitor window,controlled
+encounter_features,137,spo2_mean_monitor_window,DOUBLE,1,0,spo2 mean monitor window,controlled
+encounter_features,138,spo2_median_monitor_window,DOUBLE,1,0,spo2 median monitor window,controlled
+encounter_features,139,spo2_std_monitor_window,DOUBLE,1,0,spo2 std monitor window,controlled
+encounter_features,140,spo2_p05_monitor_window,DOUBLE,1,0,spo2 p05 monitor window,controlled
+encounter_features,141,spo2_p95_monitor_window,DOUBLE,1,0,spo2 p95 monitor window,controlled
+encounter_features,142,spo2_valid_measurement_count_monitor_window,BIGINT,1,0,spo2 valid measurement count monitor window,controlled
+encounter_features,143,spo2_observed_minutes_monitor_window,DOUBLE,1,0,spo2 observed minutes monitor window,controlled
+encounter_features,144,spo2_coverage_fraction_monitor_window,DOUBLE,1,0,spo2 coverage fraction monitor window,controlled
+encounter_features,145,temperature_min_anesthesia_window,DOUBLE,1,0,temperature min anesthesia window,controlled
+encounter_features,146,temperature_max_anesthesia_window,DOUBLE,1,0,temperature max anesthesia window,controlled
+encounter_features,147,temperature_mean_anesthesia_window,DOUBLE,1,0,temperature mean anesthesia window,controlled
+encounter_features,148,temperature_median_anesthesia_window,DOUBLE,1,0,temperature median anesthesia window,controlled
+encounter_features,149,temperature_std_anesthesia_window,DOUBLE,1,0,temperature std anesthesia window,controlled
+encounter_features,150,temperature_p05_anesthesia_window,DOUBLE,1,0,temperature p05 anesthesia window,controlled
+encounter_features,151,temperature_p95_anesthesia_window,DOUBLE,1,0,temperature p95 anesthesia window,controlled
+encounter_features,152,temperature_valid_measurement_count_anesthesia_window,BIGINT,1,0,temperature valid measurement count anesthesia window,controlled
+encounter_features,153,temperature_observed_minutes_anesthesia_window,DOUBLE,1,0,temperature observed minutes anesthesia window,controlled
+encounter_features,154,temperature_coverage_fraction_anesthesia_window,DOUBLE,1,0,temperature coverage fraction anesthesia window,controlled
+encounter_features,155,temperature_min_monitor_window,DOUBLE,1,0,temperature min monitor window,controlled
+encounter_features,156,temperature_max_monitor_window,DOUBLE,1,0,temperature max monitor window,controlled
+encounter_features,157,temperature_mean_monitor_window,DOUBLE,1,0,temperature mean monitor window,controlled
+encounter_features,158,temperature_median_monitor_window,DOUBLE,1,0,temperature median monitor window,controlled
+encounter_features,159,temperature_std_monitor_window,DOUBLE,1,0,temperature std monitor window,controlled
+encounter_features,160,temperature_p05_monitor_window,DOUBLE,1,0,temperature p05 monitor window,controlled
+encounter_features,161,temperature_p95_monitor_window,DOUBLE,1,0,temperature p95 monitor window,controlled
+encounter_features,162,temperature_valid_measurement_count_monitor_window,BIGINT,1,0,temperature valid measurement count monitor window,controlled
+encounter_features,163,temperature_observed_minutes_monitor_window,DOUBLE,1,0,temperature observed minutes monitor window,controlled
+encounter_features,164,temperature_coverage_fraction_monitor_window,DOUBLE,1,0,temperature coverage fraction monitor window,controlled
+encounter_features,165,etco2_min_anesthesia_window,DOUBLE,1,0,etco2 min anesthesia window,controlled
+encounter_features,166,etco2_max_anesthesia_window,DOUBLE,1,0,etco2 max anesthesia window,controlled
+encounter_features,167,etco2_mean_anesthesia_window,DOUBLE,1,0,etco2 mean anesthesia window,controlled
+encounter_features,168,etco2_median_anesthesia_window,DOUBLE,1,0,etco2 median anesthesia window,controlled
+encounter_features,169,etco2_std_anesthesia_window,DOUBLE,1,0,etco2 std anesthesia window,controlled
+encounter_features,170,etco2_p05_anesthesia_window,DOUBLE,1,0,etco2 p05 anesthesia window,controlled
+encounter_features,171,etco2_p95_anesthesia_window,DOUBLE,1,0,etco2 p95 anesthesia window,controlled
+encounter_features,172,etco2_valid_measurement_count_anesthesia_window,BIGINT,1,0,etco2 valid measurement count anesthesia window,controlled
+encounter_features,173,etco2_observed_minutes_anesthesia_window,DOUBLE,1,0,etco2 observed minutes anesthesia window,controlled
+encounter_features,174,etco2_coverage_fraction_anesthesia_window,DOUBLE,1,0,etco2 coverage fraction anesthesia window,controlled
+encounter_features,175,etco2_min_monitor_window,DOUBLE,1,0,etco2 min monitor window,controlled
+encounter_features,176,etco2_max_monitor_window,DOUBLE,1,0,etco2 max monitor window,controlled
+encounter_features,177,etco2_mean_monitor_window,DOUBLE,1,0,etco2 mean monitor window,controlled
+encounter_features,178,etco2_median_monitor_window,DOUBLE,1,0,etco2 median monitor window,controlled
+encounter_features,179,etco2_std_monitor_window,DOUBLE,1,0,etco2 std monitor window,controlled
+encounter_features,180,etco2_p05_monitor_window,DOUBLE,1,0,etco2 p05 monitor window,controlled
+encounter_features,181,etco2_p95_monitor_window,DOUBLE,1,0,etco2 p95 monitor window,controlled
+encounter_features,182,etco2_valid_measurement_count_monitor_window,BIGINT,1,0,etco2 valid measurement count monitor window,controlled
+encounter_features,183,etco2_observed_minutes_monitor_window,DOUBLE,1,0,etco2 observed minutes monitor window,controlled
+encounter_features,184,etco2_coverage_fraction_monitor_window,DOUBLE,1,0,etco2 coverage fraction monitor window,controlled
+encounter_features,185,ppeak_min_anesthesia_window,DOUBLE,1,0,ppeak min anesthesia window,controlled
+encounter_features,186,ppeak_max_anesthesia_window,DOUBLE,1,0,ppeak max anesthesia window,controlled
+encounter_features,187,ppeak_mean_anesthesia_window,DOUBLE,1,0,ppeak mean anesthesia window,controlled
+encounter_features,188,ppeak_median_anesthesia_window,DOUBLE,1,0,ppeak median anesthesia window,controlled
+encounter_features,189,ppeak_std_anesthesia_window,DOUBLE,1,0,ppeak std anesthesia window,controlled
+encounter_features,190,ppeak_p05_anesthesia_window,DOUBLE,1,0,ppeak p05 anesthesia window,controlled
+encounter_features,191,ppeak_p95_anesthesia_window,DOUBLE,1,0,ppeak p95 anesthesia window,controlled
+encounter_features,192,ppeak_valid_measurement_count_anesthesia_window,BIGINT,1,0,ppeak valid measurement count anesthesia window,controlled
+encounter_features,193,ppeak_observed_minutes_anesthesia_window,DOUBLE,1,0,ppeak observed minutes anesthesia window,controlled
+encounter_features,194,ppeak_coverage_fraction_anesthesia_window,DOUBLE,1,0,ppeak coverage fraction anesthesia window,controlled
+encounter_features,195,ppeak_min_monitor_window,DOUBLE,1,0,ppeak min monitor window,controlled
+encounter_features,196,ppeak_max_monitor_window,DOUBLE,1,0,ppeak max monitor window,controlled
+encounter_features,197,ppeak_mean_monitor_window,DOUBLE,1,0,ppeak mean monitor window,controlled
+encounter_features,198,ppeak_median_monitor_window,DOUBLE,1,0,ppeak median monitor window,controlled
+encounter_features,199,ppeak_std_monitor_window,DOUBLE,1,0,ppeak std monitor window,controlled
+encounter_features,200,ppeak_p05_monitor_window,DOUBLE,1,0,ppeak p05 monitor window,controlled
+encounter_features,201,ppeak_p95_monitor_window,DOUBLE,1,0,ppeak p95 monitor window,controlled
+encounter_features,202,ppeak_valid_measurement_count_monitor_window,BIGINT,1,0,ppeak valid measurement count monitor window,controlled
+encounter_features,203,ppeak_observed_minutes_monitor_window,DOUBLE,1,0,ppeak observed minutes monitor window,controlled
+encounter_features,204,ppeak_coverage_fraction_monitor_window,DOUBLE,1,0,ppeak coverage fraction monitor window,controlled
+encounter_features,205,pplat_min_anesthesia_window,DOUBLE,1,0,pplat min anesthesia window,controlled
+encounter_features,206,pplat_max_anesthesia_window,DOUBLE,1,0,pplat max anesthesia window,controlled
+encounter_features,207,pplat_mean_anesthesia_window,DOUBLE,1,0,pplat mean anesthesia window,controlled
+encounter_features,208,pplat_median_anesthesia_window,DOUBLE,1,0,pplat median anesthesia window,controlled
+encounter_features,209,pplat_std_anesthesia_window,DOUBLE,1,0,pplat std anesthesia window,controlled
+encounter_features,210,pplat_p05_anesthesia_window,DOUBLE,1,0,pplat p05 anesthesia window,controlled
+encounter_features,211,pplat_p95_anesthesia_window,DOUBLE,1,0,pplat p95 anesthesia window,controlled
+encounter_features,212,pplat_valid_measurement_count_anesthesia_window,BIGINT,1,0,pplat valid measurement count anesthesia window,controlled
+encounter_features,213,pplat_observed_minutes_anesthesia_window,DOUBLE,1,0,pplat observed minutes anesthesia window,controlled
+encounter_features,214,pplat_coverage_fraction_anesthesia_window,DOUBLE,1,0,pplat coverage fraction anesthesia window,controlled
+encounter_features,215,pplat_min_monitor_window,DOUBLE,1,0,pplat min monitor window,controlled
+encounter_features,216,pplat_max_monitor_window,DOUBLE,1,0,pplat max monitor window,controlled
+encounter_features,217,pplat_mean_monitor_window,DOUBLE,1,0,pplat mean monitor window,controlled
+encounter_features,218,pplat_median_monitor_window,DOUBLE,1,0,pplat median monitor window,controlled
+encounter_features,219,pplat_std_monitor_window,DOUBLE,1,0,pplat std monitor window,controlled
+encounter_features,220,pplat_p05_monitor_window,DOUBLE,1,0,pplat p05 monitor window,controlled
+encounter_features,221,pplat_p95_monitor_window,DOUBLE,1,0,pplat p95 monitor window,controlled
+encounter_features,222,pplat_valid_measurement_count_monitor_window,BIGINT,1,0,pplat valid measurement count monitor window,controlled
+encounter_features,223,pplat_observed_minutes_monitor_window,DOUBLE,1,0,pplat observed minutes monitor window,controlled
+encounter_features,224,pplat_coverage_fraction_monitor_window,DOUBLE,1,0,pplat coverage fraction monitor window,controlled
+encounter_features,225,peep_min_anesthesia_window,DOUBLE,1,0,peep min anesthesia window,controlled
+encounter_features,226,peep_max_anesthesia_window,DOUBLE,1,0,peep max anesthesia window,controlled
+encounter_features,227,peep_mean_anesthesia_window,DOUBLE,1,0,peep mean anesthesia window,controlled
+encounter_features,228,peep_median_anesthesia_window,DOUBLE,1,0,peep median anesthesia window,controlled
+encounter_features,229,peep_std_anesthesia_window,DOUBLE,1,0,peep std anesthesia window,controlled
+encounter_features,230,peep_p05_anesthesia_window,DOUBLE,1,0,peep p05 anesthesia window,controlled
+encounter_features,231,peep_p95_anesthesia_window,DOUBLE,1,0,peep p95 anesthesia window,controlled
+encounter_features,232,peep_valid_measurement_count_anesthesia_window,BIGINT,1,0,peep valid measurement count anesthesia window,controlled
+encounter_features,233,peep_observed_minutes_anesthesia_window,DOUBLE,1,0,peep observed minutes anesthesia window,controlled
+encounter_features,234,peep_coverage_fraction_anesthesia_window,DOUBLE,1,0,peep coverage fraction anesthesia window,controlled
+encounter_features,235,peep_min_monitor_window,DOUBLE,1,0,peep min monitor window,controlled
+encounter_features,236,peep_max_monitor_window,DOUBLE,1,0,peep max monitor window,controlled
+encounter_features,237,peep_mean_monitor_window,DOUBLE,1,0,peep mean monitor window,controlled
+encounter_features,238,peep_median_monitor_window,DOUBLE,1,0,peep median monitor window,controlled
+encounter_features,239,peep_std_monitor_window,DOUBLE,1,0,peep std monitor window,controlled
+encounter_features,240,peep_p05_monitor_window,DOUBLE,1,0,peep p05 monitor window,controlled
+encounter_features,241,peep_p95_monitor_window,DOUBLE,1,0,peep p95 monitor window,controlled
+encounter_features,242,peep_valid_measurement_count_monitor_window,BIGINT,1,0,peep valid measurement count monitor window,controlled
+encounter_features,243,peep_observed_minutes_monitor_window,DOUBLE,1,0,peep observed minutes monitor window,controlled
+encounter_features,244,peep_coverage_fraction_monitor_window,DOUBLE,1,0,peep coverage fraction monitor window,controlled
+encounter_features,245,tidal_volume_min_anesthesia_window,DOUBLE,1,0,tidal volume min anesthesia window,controlled
+encounter_features,246,tidal_volume_max_anesthesia_window,DOUBLE,1,0,tidal volume max anesthesia window,controlled
+encounter_features,247,tidal_volume_mean_anesthesia_window,DOUBLE,1,0,tidal volume mean anesthesia window,controlled
+encounter_features,248,tidal_volume_median_anesthesia_window,DOUBLE,1,0,tidal volume median anesthesia window,controlled
+encounter_features,249,tidal_volume_std_anesthesia_window,DOUBLE,1,0,tidal volume std anesthesia window,controlled
+encounter_features,250,tidal_volume_p05_anesthesia_window,DOUBLE,1,0,tidal volume p05 anesthesia window,controlled
+encounter_features,251,tidal_volume_p95_anesthesia_window,DOUBLE,1,0,tidal volume p95 anesthesia window,controlled
+encounter_features,252,tidal_volume_valid_measurement_count_anesthesia_window,BIGINT,1,0,tidal volume valid measurement count anesthesia window,controlled
+encounter_features,253,tidal_volume_observed_minutes_anesthesia_window,DOUBLE,1,0,tidal volume observed minutes anesthesia window,controlled
+encounter_features,254,tidal_volume_coverage_fraction_anesthesia_window,DOUBLE,1,0,tidal volume coverage fraction anesthesia window,controlled
+encounter_features,255,tidal_volume_min_monitor_window,DOUBLE,1,0,tidal volume min monitor window,controlled
+encounter_features,256,tidal_volume_max_monitor_window,DOUBLE,1,0,tidal volume max monitor window,controlled
+encounter_features,257,tidal_volume_mean_monitor_window,DOUBLE,1,0,tidal volume mean monitor window,controlled
+encounter_features,258,tidal_volume_median_monitor_window,DOUBLE,1,0,tidal volume median monitor window,controlled
+encounter_features,259,tidal_volume_std_monitor_window,DOUBLE,1,0,tidal volume std monitor window,controlled
+encounter_features,260,tidal_volume_p05_monitor_window,DOUBLE,1,0,tidal volume p05 monitor window,controlled
+encounter_features,261,tidal_volume_p95_monitor_window,DOUBLE,1,0,tidal volume p95 monitor window,controlled
+encounter_features,262,tidal_volume_valid_measurement_count_monitor_window,BIGINT,1,0,tidal volume valid measurement count monitor window,controlled
+encounter_features,263,tidal_volume_observed_minutes_monitor_window,DOUBLE,1,0,tidal volume observed minutes monitor window,controlled
+encounter_features,264,tidal_volume_coverage_fraction_monitor_window,DOUBLE,1,0,tidal volume coverage fraction monitor window,controlled
+encounter_features,265,minute_ventilation_min_anesthesia_window,DOUBLE,1,0,minute ventilation min anesthesia window,controlled
+encounter_features,266,minute_ventilation_max_anesthesia_window,DOUBLE,1,0,minute ventilation max anesthesia window,controlled
+encounter_features,267,minute_ventilation_mean_anesthesia_window,DOUBLE,1,0,minute ventilation mean anesthesia window,controlled
+encounter_features,268,minute_ventilation_median_anesthesia_window,DOUBLE,1,0,minute ventilation median anesthesia window,controlled
+encounter_features,269,minute_ventilation_std_anesthesia_window,DOUBLE,1,0,minute ventilation std anesthesia window,controlled
+encounter_features,270,minute_ventilation_p05_anesthesia_window,DOUBLE,1,0,minute ventilation p05 anesthesia window,controlled
+encounter_features,271,minute_ventilation_p95_anesthesia_window,DOUBLE,1,0,minute ventilation p95 anesthesia window,controlled
+encounter_features,272,minute_ventilation_valid_measurement_count_anesthesia_window,BIGINT,1,0,minute ventilation valid measurement count anesthesia window,controlled
+encounter_features,273,minute_ventilation_observed_minutes_anesthesia_window,DOUBLE,1,0,minute ventilation observed minutes anesthesia window,controlled
+encounter_features,274,minute_ventilation_coverage_fraction_anesthesia_window,DOUBLE,1,0,minute ventilation coverage fraction anesthesia window,controlled
+encounter_features,275,minute_ventilation_min_monitor_window,DOUBLE,1,0,minute ventilation min monitor window,controlled
+encounter_features,276,minute_ventilation_max_monitor_window,DOUBLE,1,0,minute ventilation max monitor window,controlled
+encounter_features,277,minute_ventilation_mean_monitor_window,DOUBLE,1,0,minute ventilation mean monitor window,controlled
+encounter_features,278,minute_ventilation_median_monitor_window,DOUBLE,1,0,minute ventilation median monitor window,controlled
+encounter_features,279,minute_ventilation_std_monitor_window,DOUBLE,1,0,minute ventilation std monitor window,controlled
+encounter_features,280,minute_ventilation_p05_monitor_window,DOUBLE,1,0,minute ventilation p05 monitor window,controlled
+encounter_features,281,minute_ventilation_p95_monitor_window,DOUBLE,1,0,minute ventilation p95 monitor window,controlled
+encounter_features,282,minute_ventilation_valid_measurement_count_monitor_window,BIGINT,1,0,minute ventilation valid measurement count monitor window,controlled
+encounter_features,283,minute_ventilation_observed_minutes_monitor_window,DOUBLE,1,0,minute ventilation observed minutes monitor window,controlled
+encounter_features,284,minute_ventilation_coverage_fraction_monitor_window,DOUBLE,1,0,minute ventilation coverage fraction monitor window,controlled
+encounter_features,285,respiratory_rate_min_anesthesia_window,DOUBLE,1,0,respiratory rate min anesthesia window,controlled
+encounter_features,286,respiratory_rate_max_anesthesia_window,DOUBLE,1,0,respiratory rate max anesthesia window,controlled
+encounter_features,287,respiratory_rate_mean_anesthesia_window,DOUBLE,1,0,respiratory rate mean anesthesia window,controlled
+encounter_features,288,respiratory_rate_median_anesthesia_window,DOUBLE,1,0,respiratory rate median anesthesia window,controlled
+encounter_features,289,respiratory_rate_std_anesthesia_window,DOUBLE,1,0,respiratory rate std anesthesia window,controlled
+encounter_features,290,respiratory_rate_p05_anesthesia_window,DOUBLE,1,0,respiratory rate p05 anesthesia window,controlled
+encounter_features,291,respiratory_rate_p95_anesthesia_window,DOUBLE,1,0,respiratory rate p95 anesthesia window,controlled
+encounter_features,292,respiratory_rate_valid_measurement_count_anesthesia_window,BIGINT,1,0,respiratory rate valid measurement count anesthesia window,controlled
+encounter_features,293,respiratory_rate_observed_minutes_anesthesia_window,DOUBLE,1,0,respiratory rate observed minutes anesthesia window,controlled
+encounter_features,294,respiratory_rate_coverage_fraction_anesthesia_window,DOUBLE,1,0,respiratory rate coverage fraction anesthesia window,controlled
+encounter_features,295,respiratory_rate_min_monitor_window,DOUBLE,1,0,respiratory rate min monitor window,controlled
+encounter_features,296,respiratory_rate_max_monitor_window,DOUBLE,1,0,respiratory rate max monitor window,controlled
+encounter_features,297,respiratory_rate_mean_monitor_window,DOUBLE,1,0,respiratory rate mean monitor window,controlled
+encounter_features,298,respiratory_rate_median_monitor_window,DOUBLE,1,0,respiratory rate median monitor window,controlled
+encounter_features,299,respiratory_rate_std_monitor_window,DOUBLE,1,0,respiratory rate std monitor window,controlled
+encounter_features,300,respiratory_rate_p05_monitor_window,DOUBLE,1,0,respiratory rate p05 monitor window,controlled
+encounter_features,301,respiratory_rate_p95_monitor_window,DOUBLE,1,0,respiratory rate p95 monitor window,controlled
+encounter_features,302,respiratory_rate_valid_measurement_count_monitor_window,BIGINT,1,0,respiratory rate valid measurement count monitor window,controlled
+encounter_features,303,respiratory_rate_observed_minutes_monitor_window,DOUBLE,1,0,respiratory rate observed minutes monitor window,controlled
+encounter_features,304,respiratory_rate_coverage_fraction_monitor_window,DOUBLE,1,0,respiratory rate coverage fraction monitor window,controlled
+encounter_features,305,anesthesia_depth_index_min_anesthesia_window,DOUBLE,1,0,anesthesia depth index min anesthesia window,controlled
+encounter_features,306,anesthesia_depth_index_max_anesthesia_window,DOUBLE,1,0,anesthesia depth index max anesthesia window,controlled
+encounter_features,307,anesthesia_depth_index_mean_anesthesia_window,DOUBLE,1,0,anesthesia depth index mean anesthesia window,controlled
+encounter_features,308,anesthesia_depth_index_median_anesthesia_window,DOUBLE,1,0,anesthesia depth index median anesthesia window,controlled
+encounter_features,309,anesthesia_depth_index_std_anesthesia_window,DOUBLE,1,0,anesthesia depth index std anesthesia window,controlled
+encounter_features,310,anesthesia_depth_index_p05_anesthesia_window,DOUBLE,1,0,anesthesia depth index p05 anesthesia window,controlled
+encounter_features,311,anesthesia_depth_index_p95_anesthesia_window,DOUBLE,1,0,anesthesia depth index p95 anesthesia window,controlled
+encounter_features,312,anesthesia_depth_index_valid_measurement_count_anesthesia_window,BIGINT,1,0,anesthesia depth index valid measurement count anesthesia window,controlled
+encounter_features,313,anesthesia_depth_index_observed_minutes_anesthesia_window,DOUBLE,1,0,anesthesia depth index observed minutes anesthesia window,controlled
+encounter_features,314,anesthesia_depth_index_coverage_fraction_anesthesia_window,DOUBLE,1,0,anesthesia depth index coverage fraction anesthesia window,controlled
+encounter_features,315,anesthesia_depth_index_min_monitor_window,DOUBLE,1,0,anesthesia depth index min monitor window,controlled
+encounter_features,316,anesthesia_depth_index_max_monitor_window,DOUBLE,1,0,anesthesia depth index max monitor window,controlled
+encounter_features,317,anesthesia_depth_index_mean_monitor_window,DOUBLE,1,0,anesthesia depth index mean monitor window,controlled
+encounter_features,318,anesthesia_depth_index_median_monitor_window,DOUBLE,1,0,anesthesia depth index median monitor window,controlled
+encounter_features,319,anesthesia_depth_index_std_monitor_window,DOUBLE,1,0,anesthesia depth index std monitor window,controlled
+encounter_features,320,anesthesia_depth_index_p05_monitor_window,DOUBLE,1,0,anesthesia depth index p05 monitor window,controlled
+encounter_features,321,anesthesia_depth_index_p95_monitor_window,DOUBLE,1,0,anesthesia depth index p95 monitor window,controlled
+encounter_features,322,anesthesia_depth_index_valid_measurement_count_monitor_window,BIGINT,1,0,anesthesia depth index valid measurement count monitor window,controlled
+encounter_features,323,anesthesia_depth_index_observed_minutes_monitor_window,DOUBLE,1,0,anesthesia depth index observed minutes monitor window,controlled
+encounter_features,324,anesthesia_depth_index_coverage_fraction_monitor_window,DOUBLE,1,0,anesthesia depth index coverage fraction monitor window,controlled
+encounter_features,325,map_lt65_any_anesthesia_window,BOOLEAN,1,0,map lt65 any anesthesia window,controlled
+encounter_features,326,map_lt65_minutes_anesthesia_window,DOUBLE,1,0,map lt65 minutes anesthesia window,controlled
+encounter_features,327,map_lt65_proportion_anesthesia_window,DOUBLE,1,0,map lt65 proportion anesthesia window,controlled
+encounter_features,328,map_lt65_longest_event_minutes_anesthesia_window,DOUBLE,1,0,map lt65 longest event minutes anesthesia window,controlled
+encounter_features,329,map_lt65_event_count_anesthesia_window,BIGINT,1,0,map lt65 event count anesthesia window,controlled
+encounter_features,330,map_lt65_auc_anesthesia_window,DOUBLE,1,0,map lt65 auc anesthesia window,controlled
+encounter_features,331,map_lt65_twa_anesthesia_window,DOUBLE,1,0,map lt65 twa anesthesia window,controlled
+encounter_features,332,map_lt65_any_monitor_window,BOOLEAN,1,0,map lt65 any monitor window,controlled
+encounter_features,333,map_lt65_minutes_monitor_window,DOUBLE,1,0,map lt65 minutes monitor window,controlled
+encounter_features,334,map_lt65_proportion_monitor_window,DOUBLE,1,0,map lt65 proportion monitor window,controlled
+encounter_features,335,map_lt65_longest_event_minutes_monitor_window,DOUBLE,1,0,map lt65 longest event minutes monitor window,controlled
+encounter_features,336,map_lt65_event_count_monitor_window,BIGINT,1,0,map lt65 event count monitor window,controlled
+encounter_features,337,map_lt65_auc_monitor_window,DOUBLE,1,0,map lt65 auc monitor window,controlled
+encounter_features,338,map_lt65_twa_monitor_window,DOUBLE,1,0,map lt65 twa monitor window,controlled
+encounter_features,339,map_lt60_any_anesthesia_window,BOOLEAN,1,0,map lt60 any anesthesia window,controlled
+encounter_features,340,map_lt60_minutes_anesthesia_window,DOUBLE,1,0,map lt60 minutes anesthesia window,controlled
+encounter_features,341,map_lt60_proportion_anesthesia_window,DOUBLE,1,0,map lt60 proportion anesthesia window,controlled
+encounter_features,342,map_lt60_longest_event_minutes_anesthesia_window,DOUBLE,1,0,map lt60 longest event minutes anesthesia window,controlled
+encounter_features,343,map_lt60_event_count_anesthesia_window,BIGINT,1,0,map lt60 event count anesthesia window,controlled
+encounter_features,344,map_lt60_auc_anesthesia_window,DOUBLE,1,0,map lt60 auc anesthesia window,controlled
+encounter_features,345,map_lt60_twa_anesthesia_window,DOUBLE,1,0,map lt60 twa anesthesia window,controlled
+encounter_features,346,map_lt60_any_monitor_window,BOOLEAN,1,0,map lt60 any monitor window,controlled
+encounter_features,347,map_lt60_minutes_monitor_window,DOUBLE,1,0,map lt60 minutes monitor window,controlled
+encounter_features,348,map_lt60_proportion_monitor_window,DOUBLE,1,0,map lt60 proportion monitor window,controlled
+encounter_features,349,map_lt60_longest_event_minutes_monitor_window,DOUBLE,1,0,map lt60 longest event minutes monitor window,controlled
+encounter_features,350,map_lt60_event_count_monitor_window,BIGINT,1,0,map lt60 event count monitor window,controlled
+encounter_features,351,map_lt60_auc_monitor_window,DOUBLE,1,0,map lt60 auc monitor window,controlled
+encounter_features,352,map_lt60_twa_monitor_window,DOUBLE,1,0,map lt60 twa monitor window,controlled
+encounter_features,353,spo2_lt90_any_anesthesia_window,BOOLEAN,1,0,spo2 lt90 any anesthesia window,controlled
+encounter_features,354,spo2_lt90_minutes_anesthesia_window,DOUBLE,1,0,spo2 lt90 minutes anesthesia window,controlled
+encounter_features,355,spo2_lt90_proportion_anesthesia_window,DOUBLE,1,0,spo2 lt90 proportion anesthesia window,controlled
+encounter_features,356,spo2_lt90_longest_event_minutes_anesthesia_window,DOUBLE,1,0,spo2 lt90 longest event minutes anesthesia window,controlled
+encounter_features,357,spo2_lt90_event_count_anesthesia_window,BIGINT,1,0,spo2 lt90 event count anesthesia window,controlled
+encounter_features,358,spo2_lt90_auc_anesthesia_window,DOUBLE,1,0,spo2 lt90 auc anesthesia window,controlled
+encounter_features,359,spo2_lt90_twa_anesthesia_window,DOUBLE,1,0,spo2 lt90 twa anesthesia window,controlled
+encounter_features,360,spo2_lt90_any_monitor_window,BOOLEAN,1,0,spo2 lt90 any monitor window,controlled
+encounter_features,361,spo2_lt90_minutes_monitor_window,DOUBLE,1,0,spo2 lt90 minutes monitor window,controlled
+encounter_features,362,spo2_lt90_proportion_monitor_window,DOUBLE,1,0,spo2 lt90 proportion monitor window,controlled
+encounter_features,363,spo2_lt90_longest_event_minutes_monitor_window,DOUBLE,1,0,spo2 lt90 longest event minutes monitor window,controlled
+encounter_features,364,spo2_lt90_event_count_monitor_window,BIGINT,1,0,spo2 lt90 event count monitor window,controlled
+encounter_features,365,spo2_lt90_auc_monitor_window,DOUBLE,1,0,spo2 lt90 auc monitor window,controlled
+encounter_features,366,spo2_lt90_twa_monitor_window,DOUBLE,1,0,spo2 lt90 twa monitor window,controlled
+encounter_features,367,spo2_le85_any_anesthesia_window,BOOLEAN,1,0,spo2 le85 any anesthesia window,controlled
+encounter_features,368,spo2_le85_minutes_anesthesia_window,DOUBLE,1,0,spo2 le85 minutes anesthesia window,controlled
+encounter_features,369,spo2_le85_proportion_anesthesia_window,DOUBLE,1,0,spo2 le85 proportion anesthesia window,controlled
+encounter_features,370,spo2_le85_longest_event_minutes_anesthesia_window,DOUBLE,1,0,spo2 le85 longest event minutes anesthesia window,controlled
+encounter_features,371,spo2_le85_event_count_anesthesia_window,BIGINT,1,0,spo2 le85 event count anesthesia window,controlled
+encounter_features,372,spo2_le85_auc_anesthesia_window,DOUBLE,1,0,spo2 le85 auc anesthesia window,controlled
+encounter_features,373,spo2_le85_twa_anesthesia_window,DOUBLE,1,0,spo2 le85 twa anesthesia window,controlled
+encounter_features,374,spo2_le85_any_monitor_window,BOOLEAN,1,0,spo2 le85 any monitor window,controlled
+encounter_features,375,spo2_le85_minutes_monitor_window,DOUBLE,1,0,spo2 le85 minutes monitor window,controlled
+encounter_features,376,spo2_le85_proportion_monitor_window,DOUBLE,1,0,spo2 le85 proportion monitor window,controlled
+encounter_features,377,spo2_le85_longest_event_minutes_monitor_window,DOUBLE,1,0,spo2 le85 longest event minutes monitor window,controlled
+encounter_features,378,spo2_le85_event_count_monitor_window,BIGINT,1,0,spo2 le85 event count monitor window,controlled
+encounter_features,379,spo2_le85_auc_monitor_window,DOUBLE,1,0,spo2 le85 auc monitor window,controlled
+encounter_features,380,spo2_le85_twa_monitor_window,DOUBLE,1,0,spo2 le85 twa monitor window,controlled
+encounter_features,381,temperature_lt36_any_anesthesia_window,BOOLEAN,1,0,temperature lt36 any anesthesia window,controlled
+encounter_features,382,temperature_lt36_minutes_anesthesia_window,DOUBLE,1,0,temperature lt36 minutes anesthesia window,controlled
+encounter_features,383,temperature_lt36_proportion_anesthesia_window,DOUBLE,1,0,temperature lt36 proportion anesthesia window,controlled
+encounter_features,384,temperature_lt36_longest_event_minutes_anesthesia_window,DOUBLE,1,0,temperature lt36 longest event minutes anesthesia window,controlled
+encounter_features,385,temperature_lt36_event_count_anesthesia_window,BIGINT,1,0,temperature lt36 event count anesthesia window,controlled
+encounter_features,386,temperature_lt36_auc_anesthesia_window,DOUBLE,1,0,temperature lt36 auc anesthesia window,controlled
+encounter_features,387,temperature_lt36_twa_anesthesia_window,DOUBLE,1,0,temperature lt36 twa anesthesia window,controlled
+encounter_features,388,temperature_lt36_any_monitor_window,BOOLEAN,1,0,temperature lt36 any monitor window,controlled
+encounter_features,389,temperature_lt36_minutes_monitor_window,DOUBLE,1,0,temperature lt36 minutes monitor window,controlled
+encounter_features,390,temperature_lt36_proportion_monitor_window,DOUBLE,1,0,temperature lt36 proportion monitor window,controlled
+encounter_features,391,temperature_lt36_longest_event_minutes_monitor_window,DOUBLE,1,0,temperature lt36 longest event minutes monitor window,controlled
+encounter_features,392,temperature_lt36_event_count_monitor_window,BIGINT,1,0,temperature lt36 event count monitor window,controlled
+encounter_features,393,temperature_lt36_auc_monitor_window,DOUBLE,1,0,temperature lt36 auc monitor window,controlled
+encounter_features,394,temperature_lt36_twa_monitor_window,DOUBLE,1,0,temperature lt36 twa monitor window,controlled
+encounter_features,395,heart_rate_lt50_any_anesthesia_window,BOOLEAN,1,0,heart rate lt50 any anesthesia window,controlled
+encounter_features,396,heart_rate_lt50_minutes_anesthesia_window,DOUBLE,1,0,heart rate lt50 minutes anesthesia window,controlled
+encounter_features,397,heart_rate_lt50_proportion_anesthesia_window,DOUBLE,1,0,heart rate lt50 proportion anesthesia window,controlled
+encounter_features,398,heart_rate_lt50_longest_event_minutes_anesthesia_window,DOUBLE,1,0,heart rate lt50 longest event minutes anesthesia window,controlled
+encounter_features,399,heart_rate_lt50_event_count_anesthesia_window,BIGINT,1,0,heart rate lt50 event count anesthesia window,controlled
+encounter_features,400,heart_rate_lt50_auc_anesthesia_window,DOUBLE,1,0,heart rate lt50 auc anesthesia window,controlled
+encounter_features,401,heart_rate_lt50_twa_anesthesia_window,DOUBLE,1,0,heart rate lt50 twa anesthesia window,controlled
+encounter_features,402,heart_rate_lt50_any_monitor_window,BOOLEAN,1,0,heart rate lt50 any monitor window,controlled
+encounter_features,403,heart_rate_lt50_minutes_monitor_window,DOUBLE,1,0,heart rate lt50 minutes monitor window,controlled
+encounter_features,404,heart_rate_lt50_proportion_monitor_window,DOUBLE,1,0,heart rate lt50 proportion monitor window,controlled
+encounter_features,405,heart_rate_lt50_longest_event_minutes_monitor_window,DOUBLE,1,0,heart rate lt50 longest event minutes monitor window,controlled
+encounter_features,406,heart_rate_lt50_event_count_monitor_window,BIGINT,1,0,heart rate lt50 event count monitor window,controlled
+encounter_features,407,heart_rate_lt50_auc_monitor_window,DOUBLE,1,0,heart rate lt50 auc monitor window,controlled
+encounter_features,408,heart_rate_lt50_twa_monitor_window,DOUBLE,1,0,heart rate lt50 twa monitor window,controlled
+encounter_features,409,heart_rate_gt100_any_anesthesia_window,BOOLEAN,1,0,heart rate gt100 any anesthesia window,controlled
+encounter_features,410,heart_rate_gt100_minutes_anesthesia_window,DOUBLE,1,0,heart rate gt100 minutes anesthesia window,controlled
+encounter_features,411,heart_rate_gt100_proportion_anesthesia_window,DOUBLE,1,0,heart rate gt100 proportion anesthesia window,controlled
+encounter_features,412,heart_rate_gt100_longest_event_minutes_anesthesia_window,DOUBLE,1,0,heart rate gt100 longest event minutes anesthesia window,controlled
+encounter_features,413,heart_rate_gt100_event_count_anesthesia_window,BIGINT,1,0,heart rate gt100 event count anesthesia window,controlled
+encounter_features,414,heart_rate_gt100_auc_anesthesia_window,DOUBLE,1,0,heart rate gt100 auc anesthesia window,controlled
+encounter_features,415,heart_rate_gt100_twa_anesthesia_window,DOUBLE,1,0,heart rate gt100 twa anesthesia window,controlled
+encounter_features,416,heart_rate_gt100_any_monitor_window,BOOLEAN,1,0,heart rate gt100 any monitor window,controlled
+encounter_features,417,heart_rate_gt100_minutes_monitor_window,DOUBLE,1,0,heart rate gt100 minutes monitor window,controlled
+encounter_features,418,heart_rate_gt100_proportion_monitor_window,DOUBLE,1,0,heart rate gt100 proportion monitor window,controlled
+encounter_features,419,heart_rate_gt100_longest_event_minutes_monitor_window,DOUBLE,1,0,heart rate gt100 longest event minutes monitor window,controlled
+encounter_features,420,heart_rate_gt100_event_count_monitor_window,BIGINT,1,0,heart rate gt100 event count monitor window,controlled
+encounter_features,421,heart_rate_gt100_auc_monitor_window,DOUBLE,1,0,heart rate gt100 auc monitor window,controlled
+encounter_features,422,heart_rate_gt100_twa_monitor_window,DOUBLE,1,0,heart rate gt100 twa monitor window,controlled
+encounter_features,423,etco2_lt30_any_anesthesia_window,BOOLEAN,1,0,etco2 lt30 any anesthesia window,controlled
+encounter_features,424,etco2_lt30_minutes_anesthesia_window,DOUBLE,1,0,etco2 lt30 minutes anesthesia window,controlled
+encounter_features,425,etco2_lt30_proportion_anesthesia_window,DOUBLE,1,0,etco2 lt30 proportion anesthesia window,controlled
+encounter_features,426,etco2_lt30_longest_event_minutes_anesthesia_window,DOUBLE,1,0,etco2 lt30 longest event minutes anesthesia window,controlled
+encounter_features,427,etco2_lt30_event_count_anesthesia_window,BIGINT,1,0,etco2 lt30 event count anesthesia window,controlled
+encounter_features,428,etco2_lt30_auc_anesthesia_window,DOUBLE,1,0,etco2 lt30 auc anesthesia window,controlled
+encounter_features,429,etco2_lt30_twa_anesthesia_window,DOUBLE,1,0,etco2 lt30 twa anesthesia window,controlled
+encounter_features,430,etco2_lt30_any_monitor_window,BOOLEAN,1,0,etco2 lt30 any monitor window,controlled
+encounter_features,431,etco2_lt30_minutes_monitor_window,DOUBLE,1,0,etco2 lt30 minutes monitor window,controlled
+encounter_features,432,etco2_lt30_proportion_monitor_window,DOUBLE,1,0,etco2 lt30 proportion monitor window,controlled
+encounter_features,433,etco2_lt30_longest_event_minutes_monitor_window,DOUBLE,1,0,etco2 lt30 longest event minutes monitor window,controlled
+encounter_features,434,etco2_lt30_event_count_monitor_window,BIGINT,1,0,etco2 lt30 event count monitor window,controlled
+encounter_features,435,etco2_lt30_auc_monitor_window,DOUBLE,1,0,etco2 lt30 auc monitor window,controlled
+encounter_features,436,etco2_lt30_twa_monitor_window,DOUBLE,1,0,etco2 lt30 twa monitor window,controlled
+encounter_features,437,etco2_gt45_any_anesthesia_window,BOOLEAN,1,0,etco2 gt45 any anesthesia window,controlled
+encounter_features,438,etco2_gt45_minutes_anesthesia_window,DOUBLE,1,0,etco2 gt45 minutes anesthesia window,controlled
+encounter_features,439,etco2_gt45_proportion_anesthesia_window,DOUBLE,1,0,etco2 gt45 proportion anesthesia window,controlled
+encounter_features,440,etco2_gt45_longest_event_minutes_anesthesia_window,DOUBLE,1,0,etco2 gt45 longest event minutes anesthesia window,controlled
+encounter_features,441,etco2_gt45_event_count_anesthesia_window,BIGINT,1,0,etco2 gt45 event count anesthesia window,controlled
+encounter_features,442,etco2_gt45_auc_anesthesia_window,DOUBLE,1,0,etco2 gt45 auc anesthesia window,controlled
+encounter_features,443,etco2_gt45_twa_anesthesia_window,DOUBLE,1,0,etco2 gt45 twa anesthesia window,controlled
+encounter_features,444,etco2_gt45_any_monitor_window,BOOLEAN,1,0,etco2 gt45 any monitor window,controlled
+encounter_features,445,etco2_gt45_minutes_monitor_window,DOUBLE,1,0,etco2 gt45 minutes monitor window,controlled
+encounter_features,446,etco2_gt45_proportion_monitor_window,DOUBLE,1,0,etco2 gt45 proportion monitor window,controlled
+encounter_features,447,etco2_gt45_longest_event_minutes_monitor_window,DOUBLE,1,0,etco2 gt45 longest event minutes monitor window,controlled
+encounter_features,448,etco2_gt45_event_count_monitor_window,BIGINT,1,0,etco2 gt45 event count monitor window,controlled
+encounter_features,449,etco2_gt45_auc_monitor_window,DOUBLE,1,0,etco2 gt45 auc monitor window,controlled
+encounter_features,450,etco2_gt45_twa_monitor_window,DOUBLE,1,0,etco2 gt45 twa monitor window,controlled
+encounter_features,451,pplat_gt30_any_anesthesia_window,BOOLEAN,1,0,pplat gt30 any anesthesia window,controlled
+encounter_features,452,pplat_gt30_minutes_anesthesia_window,DOUBLE,1,0,pplat gt30 minutes anesthesia window,controlled
+encounter_features,453,pplat_gt30_proportion_anesthesia_window,DOUBLE,1,0,pplat gt30 proportion anesthesia window,controlled
+encounter_features,454,pplat_gt30_longest_event_minutes_anesthesia_window,DOUBLE,1,0,pplat gt30 longest event minutes anesthesia window,controlled
+encounter_features,455,pplat_gt30_event_count_anesthesia_window,BIGINT,1,0,pplat gt30 event count anesthesia window,controlled
+encounter_features,456,pplat_gt30_auc_anesthesia_window,DOUBLE,1,0,pplat gt30 auc anesthesia window,controlled
+encounter_features,457,pplat_gt30_twa_anesthesia_window,DOUBLE,1,0,pplat gt30 twa anesthesia window,controlled
+encounter_features,458,pplat_gt30_any_monitor_window,BOOLEAN,1,0,pplat gt30 any monitor window,controlled
+encounter_features,459,pplat_gt30_minutes_monitor_window,DOUBLE,1,0,pplat gt30 minutes monitor window,controlled
+encounter_features,460,pplat_gt30_proportion_monitor_window,DOUBLE,1,0,pplat gt30 proportion monitor window,controlled
+encounter_features,461,pplat_gt30_longest_event_minutes_monitor_window,DOUBLE,1,0,pplat gt30 longest event minutes monitor window,controlled
+encounter_features,462,pplat_gt30_event_count_monitor_window,BIGINT,1,0,pplat gt30 event count monitor window,controlled
+encounter_features,463,pplat_gt30_auc_monitor_window,DOUBLE,1,0,pplat gt30 auc monitor window,controlled
+encounter_features,464,pplat_gt30_twa_monitor_window,DOUBLE,1,0,pplat gt30 twa monitor window,controlled
+encounter_features,465,age_years,DOUBLE,1,0,age years,controlled
+encounter_features,466,sex,VARCHAR,1,0,sex,controlled
+encounter_features,467,asa_class,VARCHAR,1,0,asa class,controlled
+encounter_features,468,anesthesia_method,VARCHAR,1,0,anesthesia method,controlled
+encounter_features,469,surgery_urgency,VARCHAR,1,0,surgery urgency,controlled
+encounter_features,470,surgery_grade,VARCHAR,1,0,surgery grade,controlled
+encounter_features,471,incision_class,VARCHAR,1,0,incision class,controlled
+encounter_features,472,clinical_department,VARCHAR,1,0,clinical department,controlled
+encounter_features,473,operating_room_type,VARCHAR,1,0,operating room type,controlled
+encounter_features,474,operating_room_occupancy_minutes,DOUBLE,1,0,operating room occupancy minutes,controlled
+encounter_features,475,anesthesia_duration_minutes,DOUBLE,1,0,anesthesia duration minutes,controlled
+encounter_features,476,procedure_duration_minutes,DOUBLE,1,0,procedure duration minutes,controlled
+encounter_features,477,anesthesia_to_procedure_start_minutes,DOUBLE,1,0,anesthesia to procedure start minutes,controlled
+encounter_features,478,procedure_end_to_anesthesia_end_minutes,DOUBLE,1,0,procedure end to anesthesia end minutes,controlled
+encounter_features,479,anesthesia_end_to_operating_room_exit_minutes,DOUBLE,1,0,anesthesia end to operating room exit minutes,controlled
+encounter_features,480,operating_room_exit_to_pacu_admission_minutes,DOUBLE,1,0,operating room exit to pacu admission minutes,controlled
+encounter_features,481,pacu_length_of_stay_minutes,DOUBLE,1,0,pacu length of stay minutes,controlled
+encounter_features,482,anesthesia_start_minute_of_day,DOUBLE,1,0,anesthesia start minute of day,controlled
+encounter_features,483,procedure_start_minute_of_day,DOUBLE,1,0,procedure start minute of day,controlled
+encounter_features,484,perioperative_cross_midnight,BOOLEAN,1,0,perioperative cross midnight,controlled
+encounter_features,485,pacu_los_ge_120min,BOOLEAN,1,0,pacu los ge 120min,controlled
+encounter_features,486,pacu_los_gt_120min,BOOLEAN,1,0,pacu los gt 120min,controlled
+encounter_features,487,medication_class_opioid_exposed,BOOLEAN,1,0,medication class opioid exposed,controlled
+encounter_features,488,medication_class_intravenous_hypnotic_exposed,BOOLEAN,1,0,medication class intravenous hypnotic exposed,controlled
+encounter_features,489,medication_class_volatile_anesthetic_exposed,BOOLEAN,1,0,medication class volatile anesthetic exposed,controlled
+encounter_features,490,medication_class_neuromuscular_blocker_exposed,BOOLEAN,1,0,medication class neuromuscular blocker exposed,controlled
+encounter_features,491,medication_class_alpha2_agonist_exposed,BOOLEAN,1,0,medication class alpha2 agonist exposed,controlled
+encounter_features,492,medication_class_vasopressor_or_inotrope_exposed,BOOLEAN,1,0,medication class vasopressor or inotrope exposed,controlled
+encounter_features,493,medication_class_antiemetic_exposed,BOOLEAN,1,0,medication class antiemetic exposed,controlled
+encounter_features,494,medication_class_corticosteroid_exposed,BOOLEAN,1,0,medication class corticosteroid exposed,controlled
+encounter_features,495,medication_class_nonopioid_analgesic_exposed,BOOLEAN,1,0,medication class nonopioid analgesic exposed,controlled
+encounter_features,496,medication_class_local_anesthetic_exposed,BOOLEAN,1,0,medication class local anesthetic exposed,controlled
+encounter_features,497,medication_class_antibiotic_exposed,BOOLEAN,1,0,medication class antibiotic exposed,controlled
+encounter_features,498,medication_class_anticholinergic_exposed,BOOLEAN,1,0,medication class anticholinergic exposed,controlled
+encounter_features,499,medication_class_neuromuscular_block_reversal_exposed,BOOLEAN,1,0,medication class neuromuscular block reversal exposed,controlled
+encounter_features,500,medication_class_beta_blocker_exposed,BOOLEAN,1,0,medication class beta blocker exposed,controlled
+encounter_features,501,medication_class_vasodilator_exposed,BOOLEAN,1,0,medication class vasodilator exposed,controlled
+encounter_features,502,medication_class_other_exposed,BOOLEAN,1,0,medication class other exposed,controlled
+encounter_features,503,atropine_total_dose_mg,DOUBLE,1,0,atropine total dose mg,controlled
+encounter_features,504,atropine_infusion_duration_minutes,INTEGER,1,0,atropine infusion duration minutes,controlled
+encounter_features,505,bupivacaine_total_dose_mg,DOUBLE,1,0,bupivacaine total dose mg,controlled
+encounter_features,506,bupivacaine_infusion_duration_minutes,INTEGER,1,0,bupivacaine infusion duration minutes,controlled
+encounter_features,507,cefuroxime_total_dose_mg,DOUBLE,1,0,cefuroxime total dose mg,controlled
+encounter_features,508,cefuroxime_infusion_duration_minutes,DOUBLE,1,0,cefuroxime infusion duration minutes,controlled
+encounter_features,509,ciprofol_total_dose_mg,DOUBLE,1,0,ciprofol total dose mg,controlled
+encounter_features,510,ciprofol_infusion_duration_minutes,DOUBLE,1,0,ciprofol infusion duration minutes,controlled
+encounter_features,511,cisatracurium_total_dose_mg,DOUBLE,1,0,cisatracurium total dose mg,controlled
+encounter_features,512,cisatracurium_infusion_duration_minutes,DOUBLE,1,0,cisatracurium infusion duration minutes,controlled
+encounter_features,513,dexamethasone_total_dose_mg,DOUBLE,1,0,dexamethasone total dose mg,controlled
+encounter_features,514,dexamethasone_infusion_duration_minutes,INTEGER,1,0,dexamethasone infusion duration minutes,controlled
+encounter_features,515,dexmedetomidine_total_dose_ug,DOUBLE,1,0,dexmedetomidine total dose ug,controlled
+encounter_features,516,dexmedetomidine_infusion_duration_minutes,DOUBLE,1,0,dexmedetomidine infusion duration minutes,controlled
+encounter_features,517,dezocine_total_dose_mg,DOUBLE,1,0,dezocine total dose mg,controlled
+encounter_features,518,dezocine_infusion_duration_minutes,INTEGER,1,0,dezocine infusion duration minutes,controlled
+encounter_features,519,dopamine_total_dose_mg,DOUBLE,1,0,dopamine total dose mg,controlled
+encounter_features,520,dopamine_infusion_duration_minutes,DOUBLE,1,0,dopamine infusion duration minutes,controlled
+encounter_features,521,droperidol_total_dose_mg,DOUBLE,1,0,droperidol total dose mg,controlled
+encounter_features,522,droperidol_infusion_duration_minutes,INTEGER,1,0,droperidol infusion duration minutes,controlled
+encounter_features,523,ephedrine_total_dose_mg,DOUBLE,1,0,ephedrine total dose mg,controlled
+encounter_features,524,ephedrine_infusion_duration_minutes,INTEGER,1,0,ephedrine infusion duration minutes,controlled
+encounter_features,525,epinephrine_total_dose_ug,DOUBLE,1,0,epinephrine total dose ug,controlled
+encounter_features,526,epinephrine_infusion_duration_minutes,DOUBLE,1,0,epinephrine infusion duration minutes,controlled
+encounter_features,527,esketamine_total_dose_mg,DOUBLE,1,0,esketamine total dose mg,controlled
+encounter_features,528,esketamine_infusion_duration_minutes,DOUBLE,1,0,esketamine infusion duration minutes,controlled
+encounter_features,529,esmolol_total_dose_mg,DOUBLE,1,0,esmolol total dose mg,controlled
+encounter_features,530,esmolol_infusion_duration_minutes,DOUBLE,1,0,esmolol infusion duration minutes,controlled
+encounter_features,531,etomidate_total_dose_mg,DOUBLE,1,0,etomidate total dose mg,controlled
+encounter_features,532,etomidate_infusion_duration_minutes,INTEGER,1,0,etomidate infusion duration minutes,controlled
+encounter_features,533,fentanyl_total_dose_ug,DOUBLE,1,0,fentanyl total dose ug,controlled
+encounter_features,534,fentanyl_infusion_duration_minutes,DOUBLE,1,0,fentanyl infusion duration minutes,controlled
+encounter_features,535,flurbiprofen_axetil_total_dose_mg,DOUBLE,1,0,flurbiprofen axetil total dose mg,controlled
+encounter_features,536,flurbiprofen_axetil_infusion_duration_minutes,INTEGER,1,0,flurbiprofen axetil infusion duration minutes,controlled
+encounter_features,537,granisetron_total_dose_mg,DOUBLE,1,0,granisetron total dose mg,controlled
+encounter_features,538,granisetron_infusion_duration_minutes,INTEGER,1,0,granisetron infusion duration minutes,controlled
+encounter_features,539,isoprenaline_total_dose_ug,DOUBLE,1,0,isoprenaline total dose ug,controlled
+encounter_features,540,isoprenaline_infusion_duration_minutes,DOUBLE,1,0,isoprenaline infusion duration minutes,controlled
+encounter_features,541,levofloxacin_total_dose_mg,DOUBLE,1,0,levofloxacin total dose mg,controlled
+encounter_features,542,levofloxacin_infusion_duration_minutes,INTEGER,1,0,levofloxacin infusion duration minutes,controlled
+encounter_features,543,lidocaine_total_dose_mg,DOUBLE,1,0,lidocaine total dose mg,controlled
+encounter_features,544,lidocaine_infusion_duration_minutes,DOUBLE,1,0,lidocaine infusion duration minutes,controlled
+encounter_features,545,metaraminol_total_dose_mg,DOUBLE,1,0,metaraminol total dose mg,controlled
+encounter_features,546,metaraminol_infusion_duration_minutes,DOUBLE,1,0,metaraminol infusion duration minutes,controlled
+encounter_features,547,methylprednisolone_total_dose_mg,DOUBLE,1,0,methylprednisolone total dose mg,controlled
+encounter_features,548,methylprednisolone_infusion_duration_minutes,INTEGER,1,0,methylprednisolone infusion duration minutes,controlled
+encounter_features,549,midazolam_total_dose_mg,DOUBLE,1,0,midazolam total dose mg,controlled
+encounter_features,550,midazolam_infusion_duration_minutes,INTEGER,1,0,midazolam infusion duration minutes,controlled
+encounter_features,551,nalbuphine_total_dose_mg,DOUBLE,1,0,nalbuphine total dose mg,controlled
+encounter_features,552,nalbuphine_infusion_duration_minutes,INTEGER,1,0,nalbuphine infusion duration minutes,controlled
+encounter_features,553,neostigmine_infusion_duration_minutes,INTEGER,1,0,neostigmine infusion duration minutes,controlled
+encounter_features,554,nitroglycerin_total_dose_mg,DOUBLE,1,0,nitroglycerin total dose mg,controlled
+encounter_features,555,nitroglycerin_infusion_duration_minutes,DOUBLE,1,0,nitroglycerin infusion duration minutes,controlled
+encounter_features,556,norepinephrine_total_dose_ug,DOUBLE,1,0,norepinephrine total dose ug,controlled
+encounter_features,557,norepinephrine_infusion_duration_minutes,DOUBLE,1,0,norepinephrine infusion duration minutes,controlled
+encounter_features,558,ondansetron_total_dose_mg,DOUBLE,1,0,ondansetron total dose mg,controlled
+encounter_features,559,ondansetron_infusion_duration_minutes,INTEGER,1,0,ondansetron infusion duration minutes,controlled
+encounter_features,560,oxycodone_total_dose_mg,DOUBLE,1,0,oxycodone total dose mg,controlled
+encounter_features,561,oxycodone_infusion_duration_minutes,INTEGER,1,0,oxycodone infusion duration minutes,controlled
+encounter_features,562,parecoxib_total_dose_mg,DOUBLE,1,0,parecoxib total dose mg,controlled
+encounter_features,563,parecoxib_infusion_duration_minutes,INTEGER,1,0,parecoxib infusion duration minutes,controlled
+encounter_features,564,pentazocine_total_dose_mg,DOUBLE,1,0,pentazocine total dose mg,controlled
+encounter_features,565,pentazocine_infusion_duration_minutes,DOUBLE,1,0,pentazocine infusion duration minutes,controlled
+encounter_features,566,phenylephrine_total_dose_ug,DOUBLE,1,0,phenylephrine total dose ug,controlled
+encounter_features,567,phenylephrine_infusion_duration_minutes,DOUBLE,1,0,phenylephrine infusion duration minutes,controlled
+encounter_features,568,piperacillin_tazobactam_total_dose_mg,DOUBLE,1,0,piperacillin tazobactam total dose mg,controlled
+encounter_features,569,piperacillin_tazobactam_infusion_duration_minutes,DOUBLE,1,0,piperacillin tazobactam infusion duration minutes,controlled
+encounter_features,570,propofol_total_dose_mg,DOUBLE,1,0,propofol total dose mg,controlled
+encounter_features,571,propofol_infusion_duration_minutes,DOUBLE,1,0,propofol infusion duration minutes,controlled
+encounter_features,572,regional_nerve_block_record_infusion_duration_minutes,INTEGER,1,0,regional nerve block record infusion duration minutes,controlled
+encounter_features,573,remifentanil_total_dose_ug,DOUBLE,1,0,remifentanil total dose ug,controlled
+encounter_features,574,remifentanil_infusion_duration_minutes,DOUBLE,1,0,remifentanil infusion duration minutes,controlled
+encounter_features,575,remimazolam_total_dose_mg,DOUBLE,1,0,remimazolam total dose mg,controlled
+encounter_features,576,remimazolam_infusion_duration_minutes,DOUBLE,1,0,remimazolam infusion duration minutes,controlled
+encounter_features,577,rocuronium_total_dose_mg,DOUBLE,1,0,rocuronium total dose mg,controlled
+encounter_features,578,rocuronium_infusion_duration_minutes,DOUBLE,1,0,rocuronium infusion duration minutes,controlled
+encounter_features,579,ropivacaine_total_dose_mg,DOUBLE,1,0,ropivacaine total dose mg,controlled
+encounter_features,580,ropivacaine_infusion_duration_minutes,INTEGER,1,0,ropivacaine infusion duration minutes,controlled
+encounter_features,581,sevoflurane_infusion_duration_minutes,DOUBLE,1,0,sevoflurane infusion duration minutes,controlled
+encounter_features,582,sufentanil_total_dose_ug,DOUBLE,1,0,sufentanil total dose ug,controlled
+encounter_features,583,sufentanil_infusion_duration_minutes,DOUBLE,1,0,sufentanil infusion duration minutes,controlled
+encounter_features,584,sugammadex_infusion_duration_minutes,INTEGER,1,0,sugammadex infusion duration minutes,controlled
+encounter_features,585,tramadol_total_dose_mg,DOUBLE,1,0,tramadol total dose mg,controlled
+encounter_features,586,tramadol_infusion_duration_minutes,INTEGER,1,0,tramadol infusion duration minutes,controlled
+encounter_features,587,neuromuscular_block_reversal_exposed,BOOLEAN,1,0,neuromuscular block reversal exposed,controlled
+encounter_features,588,sugammadex_exposed,BOOLEAN,1,0,sugammadex exposed,controlled
+encounter_features,589,sugammadex_total_dose_mg,DOUBLE,1,0,sugammadex total dose mg,controlled
+encounter_features,590,neostigmine_atropine_combination_exposed,BOOLEAN,1,0,neostigmine atropine combination exposed,controlled
+encounter_features,591,neostigmine_total_dose_mg,DOUBLE,1,0,neostigmine total dose mg,controlled
+encounter_features,592,atropine_reversal_total_dose_mg,DOUBLE,1,0,atropine reversal total dose mg,controlled
+encounter_features,593,reversal_administration_phase,VARCHAR,1,0,reversal administration phase,controlled
+encounter_features,594,postoperative_nerve_block_analgesia,BOOLEAN,1,0,postoperative nerve block analgesia,controlled
+encounter_features,595,post_extubation_pacu_stay_minutes,DOUBLE,1,0,post extubation pacu stay minutes,controlled
+encounter_features,596,one_lung_ventilation_exposed,BOOLEAN,1,0,one lung ventilation exposed,controlled
+encounter_features,597,one_lung_ventilation_duration_minutes,DOUBLE,1,0,one lung ventilation duration minutes,controlled
+encounter_features,598,one_lung_ventilation_airway_device,VARCHAR,1,0,one lung ventilation airway device,controlled
+encounter_features,599,one_lung_ventilation_calculation_method,VARCHAR,1,0,one lung ventilation calculation method,controlled
+encounter_features,600,one_lung_ventilation_review_required,BOOLEAN,1,0,one lung ventilation review required,controlled
+encounters,1,encounter_id,VARCHAR,1,1,encounter id,controlled
+encounters,2,patient_id,VARCHAR,1,1,patient id,controlled
+encounters,3,packet_id,VARCHAR,1,1,packet id,controlled
+encounters,4,candidate_xls_source_file_id,VARCHAR,1,1,candidate xls source file id,controlled
+encounters,5,encounter_date,VARCHAR,1,0,encounter date,controlled
+encounters,6,date_precision,VARCHAR,1,0,date precision,controlled
+encounters,7,date_is_inferred,BOOLEAN,1,0,date is inferred,controlled
+encounters,8,date_conflict,BOOLEAN,1,0,date conflict,controlled
+encounters,9,age_years,DOUBLE,1,0,age years,controlled
+encounters,10,sex,VARCHAR,1,0,sex,controlled
+encounters,11,anesthesia_start,VARCHAR,1,0,anesthesia start,controlled
+encounters,12,anesthesia_end,VARCHAR,1,0,anesthesia end,controlled
+encounters,13,procedure_start,VARCHAR,1,0,procedure start,controlled
+encounters,14,procedure_end,VARCHAR,1,0,procedure end,controlled
+encounters,15,monitor_start_time,VARCHAR,1,0,monitor start time,controlled
+encounters,16,monitor_end_time,VARCHAR,1,0,monitor end time,controlled
+encounters,17,duration_minutes,DOUBLE,1,0,duration minutes,controlled
+encounters,18,cross_midnight,BOOLEAN,1,0,cross midnight,controlled
+encounters,19,operating_room_type,VARCHAR,1,0,operating room type,controlled
+encounters,20,operating_room_number,VARCHAR,1,0,operating room number,controlled
+encounters,21,clinical_department,VARCHAR,1,0,clinical department,controlled
+encounters,22,anesthesia_method,VARCHAR,1,0,anesthesia method,controlled
+encounters,23,surgery_urgency,VARCHAR,1,0,surgery urgency,controlled
+encounters,24,surgery_grade,VARCHAR,1,0,surgery grade,controlled
+encounters,25,incision_class,VARCHAR,1,0,incision class,controlled
+encounters,26,asa_class,VARCHAR,1,0,asa class,controlled
+encounters,27,operating_room_entry,VARCHAR,1,0,operating room entry,controlled
+encounters,28,operating_room_exit,VARCHAR,1,0,operating room exit,controlled
+encounters,29,pacu_admission,VARCHAR,1,0,pacu admission,controlled
+encounters,30,pacu_discharge,VARCHAR,1,0,pacu discharge,controlled
+encounters,31,registry_record_id,VARCHAR,1,1,registry record id,controlled
+feature_definitions,1,feature_definition_id,VARCHAR,1,1,feature definition id,controlled
+feature_definitions,2,feature_name,VARCHAR,1,0,feature name,controlled
+feature_definitions,3,wide_column,VARCHAR,1,0,wide column,controlled
+feature_definitions,4,feature_set,VARCHAR,1,0,feature set,controlled
+feature_definitions,5,feature_version,VARCHAR,1,0,feature version,controlled
+feature_definitions,6,domain,VARCHAR,1,0,domain,controlled
+feature_definitions,7,value_type,VARCHAR,1,0,value type,controlled
+feature_definitions,8,unit,VARCHAR,1,0,unit,controlled
+feature_definitions,9,window_name,VARCHAR,1,0,window name,controlled
+feature_definitions,10,source_tables_json,JSON,1,0,source tables json,controlled
+feature_definitions,11,algorithm,VARCHAR,1,0,algorithm,controlled
+feature_definitions,12,threshold_operator,VARCHAR,1,0,threshold operator,controlled
+feature_definitions,13,threshold_value,DOUBLE,1,0,threshold value,controlled
+feature_definitions,14,threshold_unit,VARCHAR,1,0,threshold unit,controlled
+feature_definitions,15,eligibility_rule,VARCHAR,1,0,eligibility rule,controlled
+feature_definitions,16,missingness_rule,VARCHAR,1,0,missingness rule,controlled
+feature_definitions,17,evidence_policy,VARCHAR,1,0,evidence policy,controlled
+feature_definitions,18,reference_urls_json,JSON,1,0,reference urls json,controlled
+feature_definitions,19,created_at,VARCHAR,1,0,created at,controlled
+field_evidence,1,field_evidence_id,VARCHAR,1,1,field evidence id,controlled
+field_evidence,2,structured_field_id,VARCHAR,1,1,structured field id,controlled
+field_evidence,3,encounter_id,VARCHAR,1,1,encounter id,controlled
+field_evidence,4,entity_type,VARCHAR,1,0,entity type,controlled
+field_evidence,5,source_record_key,VARCHAR,1,0,source record key,controlled
+field_evidence,6,field_name,VARCHAR,1,0,field name,controlled
+field_evidence,7,evidence_id,VARCHAR,1,1,evidence id,controlled
+field_evidence,8,evidence_type,VARCHAR,1,0,evidence type,controlled
+field_evidence,9,source_file_id,VARCHAR,1,1,source file id,controlled
+field_evidence,10,image_id,VARCHAR,1,1,image id,controlled
+field_evidence,11,ocr_block_id,VARCHAR,1,1,ocr block id,controlled
+field_evidence,12,bbox_json,VARCHAR,1,0,bbox json,controlled
+field_evidence,13,ocr_confidence,DOUBLE,1,0,ocr confidence,controlled
+field_observations,1,observation_id,VARCHAR,1,1,observation id,controlled
+field_observations,2,encounter_id,VARCHAR,1,1,encounter id,controlled
+field_observations,3,entity_type,VARCHAR,1,0,entity type,controlled
+field_observations,4,source_record_key,VARCHAR,1,0,source record key,controlled
+field_observations,5,field_name,VARCHAR,1,0,field name,controlled
+field_observations,6,value_type,VARCHAR,1,0,value type,controlled
+field_observations,7,value_text,VARCHAR,1,0,value text,controlled
+field_observations,8,value_numeric,DOUBLE,1,0,value numeric,controlled
+field_observations,9,source_type,VARCHAR,1,0,source type,controlled
+field_observations,10,evidence_id,VARCHAR,1,1,evidence id,controlled
+field_observations,11,observation_status,VARCHAR,1,0,observation status,controlled
+field_observations,12,conflict_type,VARCHAR,1,0,conflict type,controlled
+field_observations,13,observed_at,VARCHAR,1,0,observed at,controlled
+fluids_outputs,1,fluid_output_id,VARCHAR,1,1,fluid output id,controlled
+fluids_outputs,2,encounter_id,VARCHAR,1,1,encounter id,controlled
+fluids_outputs,3,source_record_key,VARCHAR,1,0,source record key,controlled
+fluids_outputs,4,category,VARCHAR,1,0,category,controlled
+fluids_outputs,5,name,VARCHAR,1,0,name,controlled
+fluids_outputs,6,amount_raw,VARCHAR,1,0,amount raw,controlled
+fluids_outputs,7,amount_value,DOUBLE,1,0,amount value,controlled
+fluids_outputs,8,amount_unit,VARCHAR,1,0,amount unit,controlled
+fluids_outputs,9,start_time,VARCHAR,1,0,start time,controlled
+fluids_outputs,10,end_time,VARCHAR,1,0,end time,controlled
+fluids_outputs,11,route,VARCHAR,1,0,route,controlled
+fluids_outputs,12,evidence_ids_json,VARCHAR,1,0,evidence ids json,controlled
+image_index,1,image_id,VARCHAR,1,1,image id,controlled
+image_index,2,source_file_id,VARCHAR,1,1,source file id,controlled
+image_index,3,encounter_id,VARCHAR,1,1,encounter id,controlled
+image_index,4,image_role,VARCHAR,1,0,image role,controlled
+image_index,5,page_index,BIGINT,1,0,page index,controlled
+image_index,6,width_px,BIGINT,1,0,width px,controlled
+image_index,7,height_px,BIGINT,1,0,height px,controlled
+image_index,8,orientation_degrees,BIGINT,1,0,orientation degrees,controlled
+image_index,9,anchor_status,VARCHAR,1,0,anchor status,controlled
+image_index,10,curve_region_json,VARCHAR,1,0,curve region json,controlled
+image_index,11,ocr_status,VARCHAR,1,0,ocr status,controlled
+image_index,12,created_at,VARCHAR,1,0,created at,controlled
+image_index,13,updated_at,VARCHAR,1,0,updated at,controlled
+medication_administrations,1,medication_administration_id,VARCHAR,1,1,medication administration id,controlled
+medication_administrations,2,encounter_id,VARCHAR,1,1,encounter id,controlled
+medication_administrations,3,source_record_key,VARCHAR,1,0,source record key,controlled
+medication_administrations,4,medication_name,VARCHAR,1,0,medication name,controlled
+medication_administrations,5,route,VARCHAR,1,0,route,controlled
+medication_administrations,6,concentration_raw,VARCHAR,1,0,concentration raw,controlled
+medication_administrations,7,concentration_value,DOUBLE,1,0,concentration value,controlled
+medication_administrations,8,concentration_unit,VARCHAR,1,0,concentration unit,controlled
+medication_administrations,9,dose_raw,VARCHAR,1,0,dose raw,controlled
+medication_administrations,10,dose_value,DOUBLE,1,0,dose value,controlled
+medication_administrations,11,dose_unit,VARCHAR,1,0,dose unit,controlled
+medication_administrations,12,rate_raw,VARCHAR,1,0,rate raw,controlled
+medication_administrations,13,rate_value,DOUBLE,1,0,rate value,controlled
+medication_administrations,14,rate_unit,VARCHAR,1,0,rate unit,controlled
+medication_administrations,15,start_time,VARCHAR,1,0,start time,controlled
+medication_administrations,16,end_time,VARCHAR,1,0,end time,controlled
+medication_administrations,17,status,VARCHAR,1,0,status,controlled
+medication_administrations,18,note,VARCHAR,1,0,note,controlled
+medication_administrations,19,evidence_ids_json,VARCHAR,1,0,evidence ids json,controlled
+medication_administrations_canonical,1,canonical_administration_id,VARCHAR,1,1,canonical administration id,controlled
+medication_administrations_canonical,2,encounter_id,VARCHAR,1,1,encounter id,controlled
+medication_administrations_canonical,3,generic_name,VARCHAR,1,0,generic name,controlled
+medication_administrations_canonical,4,medication_class,VARCHAR,1,0,medication class,controlled
+medication_administrations_canonical,5,administration_status,VARCHAR,1,0,administration status,controlled
+medication_administrations_canonical,6,administration_phase,VARCHAR,1,0,administration phase,controlled
+medication_administrations_canonical,7,source_priority,VARCHAR,1,0,source priority,controlled
+medication_administrations_canonical,8,source_roles_json,JSON,1,0,source roles json,controlled
+medication_administrations_canonical,9,route,VARCHAR,1,0,route,controlled
+medication_administrations_canonical,10,original_dose_value,DOUBLE,1,0,original dose value,controlled
+medication_administrations_canonical,11,original_dose_unit,VARCHAR,1,0,original dose unit,controlled
+medication_administrations_canonical,12,canonical_dose_value,DOUBLE,1,0,canonical dose value,controlled
+medication_administrations_canonical,13,canonical_dose_unit,VARCHAR,1,0,canonical dose unit,controlled
+medication_administrations_canonical,14,infusion_duration_minutes,DOUBLE,1,0,infusion duration minutes,controlled
+medication_administrations_canonical,15,rate_value,DOUBLE,1,0,rate value,controlled
+medication_administrations_canonical,16,rate_unit,VARCHAR,1,0,rate unit,controlled
+medication_administrations_canonical,17,concentration_value,DOUBLE,1,0,concentration value,controlled
+medication_administrations_canonical,18,concentration_unit,VARCHAR,1,0,concentration unit,controlled
+medication_administrations_canonical,19,dose_method,VARCHAR,1,0,dose method,controlled
+medication_administrations_canonical,20,start_time,VARCHAR,1,0,start time,controlled
+medication_administrations_canonical,21,end_time,VARCHAR,1,0,end time,controlled
+medication_administrations_canonical,22,source_medication_administration_ids_json,JSON,1,0,source medication administration ids json,controlled
+medication_administrations_canonical,23,evidence_ids_json,JSON,1,0,evidence ids json,controlled
+medication_administrations_canonical,24,quality_flag,VARCHAR,1,0,quality flag,controlled
+medication_administrations_canonical,25,created_at,VARCHAR,1,0,created at,controlled
+monitor_codebook,1,monitor_code,VARCHAR,1,0,monitor code,controlled
+monitor_codebook,2,label_raw_canonical,VARCHAR,1,0,label raw canonical,controlled
+monitor_codebook,3,concept_candidate,VARCHAR,1,0,concept candidate,controlled
+monitor_codebook,4,concept_label,VARCHAR,1,0,concept label,controlled
+monitor_codebook,5,unit_candidate,VARCHAR,1,0,unit candidate,controlled
+monitor_codebook,6,mapping_confidence,DOUBLE,1,0,mapping confidence,controlled
+monitor_codebook,7,mapping_basis,VARCHAR,1,0,mapping basis,controlled
+monitor_codebook,8,expected_min,DOUBLE,1,0,expected min,controlled
+monitor_codebook,9,expected_max,DOUBLE,1,0,expected max,controlled
+monitor_codebook,10,zero_policy,VARCHAR,1,0,zero policy,controlled
+monitor_codebook,11,out_of_range_policy,VARCHAR,1,0,out of range policy,controlled
+monitor_codebook,12,observed_file_count,BIGINT,1,0,observed file count,controlled
+monitor_codebook,13,observed_value_count,BIGINT,1,0,observed value count,controlled
+monitor_codebook,14,status,VARCHAR,1,0,status,controlled
+monitor_codebook,15,updated_at,VARCHAR,1,0,updated at,controlled
+ocr_blocks,1,ocr_block_id,VARCHAR,1,1,ocr block id,controlled
+ocr_blocks,2,image_id,VARCHAR,1,1,image id,controlled
+ocr_blocks,3,source_file_id,VARCHAR,1,1,source file id,controlled
+ocr_blocks,4,encounter_id,VARCHAR,1,1,encounter id,controlled
+ocr_blocks,5,page_index,BIGINT,1,0,page index,controlled
+ocr_blocks,6,block_index,BIGINT,1,0,block index,controlled
+ocr_blocks,7,region_type,VARCHAR,1,0,region type,controlled
+ocr_blocks,8,reading_order,BIGINT,1,0,reading order,controlled
+ocr_blocks,9,confidence,DOUBLE,1,0,confidence,controlled
+ocr_blocks,10,bbox_json,VARCHAR,1,0,bbox json,controlled
+ocr_blocks,11,bbox_normalized_json,VARCHAR,1,0,bbox normalized json,controlled
+ocr_blocks,12,ocr_engine,VARCHAR,1,0,ocr engine,controlled
+ocr_blocks,13,ocr_model,VARCHAR,1,0,ocr model,controlled
+ocr_blocks,14,ocr_device,VARCHAR,1,0,ocr device,controlled
+ocr_blocks,15,ocr_version,VARCHAR,1,0,ocr version,controlled
+ocr_blocks,16,created_at,VARCHAR,1,0,created at,controlled
+one_lung_ventilation,1,one_lung_ventilation_id,VARCHAR,1,1,one lung ventilation id,controlled
+one_lung_ventilation,2,encounter_id,VARCHAR,1,1,encounter id,controlled
+one_lung_ventilation,3,exposure_status,BOOLEAN,1,0,exposure status,controlled
+one_lung_ventilation,4,airway_device,VARCHAR,1,0,airway device,controlled
+one_lung_ventilation,5,evidence_type,VARCHAR,1,0,evidence type,controlled
+one_lung_ventilation,6,start_time,VARCHAR,1,0,start time,controlled
+one_lung_ventilation,7,end_time,VARCHAR,1,0,end time,controlled
+one_lung_ventilation,8,duration_minutes,DOUBLE,1,0,duration minutes,controlled
+one_lung_ventilation,9,calculation_method,VARCHAR,1,0,calculation method,controlled
+one_lung_ventilation,10,review_status,VARCHAR,1,0,review status,controlled
+one_lung_ventilation,11,review_reason,VARCHAR,1,0,review reason,controlled
+one_lung_ventilation,12,evidence_ids_json,JSON,1,0,evidence ids json,controlled
+one_lung_ventilation,13,created_at,VARCHAR,1,0,created at,controlled
+patients,1,patient_id,VARCHAR,1,1,patient id,controlled
+patients,2,linkage_basis,VARCHAR,1,0,linkage basis,controlled
+patients,3,linkage_status,VARCHAR,1,0,linkage status,controlled
+patients,4,sex,VARCHAR,1,0,sex,controlled
+patients,5,created_at,VARCHAR,1,0,created at,controlled
+patients,6,updated_at,VARCHAR,1,0,updated at,controlled
+perioperative_registry,1,registry_record_id,VARCHAR,1,1,registry record id,controlled
+perioperative_registry,2,encounter_id,VARCHAR,1,1,encounter id,controlled
+perioperative_registry,3,source_file_id,VARCHAR,1,1,source file id,controlled
+perioperative_registry,4,worksheet_alias,VARCHAR,1,0,worksheet alias,controlled
+perioperative_registry,5,source_row,INTEGER,1,0,source row,controlled
+perioperative_registry,6,record_origin,VARCHAR,1,0,record origin,controlled
+perioperative_registry,7,shifted_surgery_date,VARCHAR,1,0,shifted surgery date,controlled
+perioperative_registry,8,age_years,DOUBLE,1,0,age years,controlled
+perioperative_registry,9,sex,VARCHAR,1,0,sex,controlled
+perioperative_registry,10,operating_room_type,VARCHAR,1,0,operating room type,controlled
+perioperative_registry,11,operating_room_number,VARCHAR,1,0,operating room number,controlled
+perioperative_registry,12,clinical_department,VARCHAR,1,0,clinical department,controlled
+perioperative_registry,13,anesthesia_method,VARCHAR,1,0,anesthesia method,controlled
+perioperative_registry,14,surgery_urgency,VARCHAR,1,0,surgery urgency,controlled
+perioperative_registry,15,surgery_grade,VARCHAR,1,0,surgery grade,controlled
+perioperative_registry,16,incision_class,VARCHAR,1,0,incision class,controlled
+perioperative_registry,17,asa_class,VARCHAR,1,0,asa class,controlled
+perioperative_registry,18,operating_room_entry,VARCHAR,1,0,operating room entry,controlled
+perioperative_registry,19,anesthesia_start,VARCHAR,1,0,anesthesia start,controlled
+perioperative_registry,20,procedure_start,VARCHAR,1,0,procedure start,controlled
+perioperative_registry,21,procedure_end,VARCHAR,1,0,procedure end,controlled
+perioperative_registry,22,anesthesia_end,VARCHAR,1,0,anesthesia end,controlled
+perioperative_registry,23,operating_room_exit,VARCHAR,1,0,operating room exit,controlled
+perioperative_registry,24,pacu_admission,VARCHAR,1,0,pacu admission,controlled
+perioperative_registry,25,pacu_discharge,VARCHAR,1,0,pacu discharge,controlled
+perioperative_registry,26,pacu_length_of_stay_minutes,DOUBLE,1,0,pacu length of stay minutes,controlled
+perioperative_registry,27,diagnosis_text,VARCHAR,1,0,diagnosis text,controlled
+perioperative_registry,28,procedure_text,VARCHAR,1,0,procedure text,controlled
+perioperative_registry,29,match_method,VARCHAR,1,0,match method,controlled
+perioperative_registry,30,match_confidence,VARCHAR,1,0,match confidence,controlled
+perioperative_registry,31,evidence_ids_json,VARCHAR,1,0,evidence ids json,controlled
+perioperative_registry,32,created_at,VARCHAR,1,0,created at,controlled
+procedures,1,procedure_id,VARCHAR,1,1,procedure id,controlled
+procedures,2,encounter_id,VARCHAR,1,1,encounter id,controlled
+procedures,3,source_record_key,VARCHAR,1,0,source record key,controlled
+procedures,4,procedure_text,VARCHAR,1,0,procedure text,controlled
+procedures,5,procedure_type,VARCHAR,1,0,procedure type,controlled
+procedures,6,surgical_position,VARCHAR,1,0,surgical position,controlled
+procedures,7,start_time,VARCHAR,1,0,start time,controlled
+procedures,8,end_time,VARCHAR,1,0,end time,controlled
+procedures,9,evidence_ids_json,VARCHAR,1,0,evidence ids json,controlled
+quality_issues,1,issue_id,VARCHAR,1,1,issue id,controlled
+quality_issues,2,encounter_id,VARCHAR,1,1,encounter id,controlled
+quality_issues,3,table_name,VARCHAR,1,0,table name,controlled
+quality_issues,4,source_record_key,VARCHAR,1,0,source record key,controlled
+quality_issues,5,issue_type,VARCHAR,1,0,issue type,controlled
+quality_issues,6,severity,VARCHAR,1,0,severity,controlled
+quality_issues,7,details,VARCHAR,1,0,details,controlled
+recovery_outcomes,1,recovery_outcome_id,VARCHAR,1,1,recovery outcome id,controlled
+recovery_outcomes,2,encounter_id,VARCHAR,1,1,encounter id,controlled
+recovery_outcomes,3,source_record_key,VARCHAR,1,0,source record key,controlled
+recovery_outcomes,4,outcome_name,VARCHAR,1,0,outcome name,controlled
+recovery_outcomes,5,value_raw,VARCHAR,1,0,value raw,controlled
+recovery_outcomes,6,value_numeric,DOUBLE,1,0,value numeric,controlled
+recovery_outcomes,7,value_text,VARCHAR,1,0,value text,controlled
+recovery_outcomes,8,unit,VARCHAR,1,0,unit,controlled
+recovery_outcomes,9,measurement_time,VARCHAR,1,0,measurement time,controlled
+recovery_outcomes,10,location,VARCHAR,1,0,location,controlled
+recovery_outcomes,11,evidence_ids_json,VARCHAR,1,0,evidence ids json,controlled
+recovery_outcomes_canonical,1,canonical_outcome_id,VARCHAR,1,1,canonical outcome id,controlled
+recovery_outcomes_canonical,2,encounter_id,VARCHAR,1,1,encounter id,controlled
+recovery_outcomes_canonical,3,canonical_name,VARCHAR,1,0,canonical name,controlled
+recovery_outcomes_canonical,4,time_context,VARCHAR,1,0,time context,controlled
+recovery_outcomes_canonical,5,value_numeric,DOUBLE,1,0,value numeric,controlled
+recovery_outcomes_canonical,6,value_text,VARCHAR,1,0,value text,controlled
+recovery_outcomes_canonical,7,unit,VARCHAR,1,0,unit,controlled
+recovery_outcomes_canonical,8,measurement_time,VARCHAR,1,0,measurement time,controlled
+recovery_outcomes_canonical,9,location,VARCHAR,1,0,location,controlled
+recovery_outcomes_canonical,10,selection_method,VARCHAR,1,0,selection method,controlled
+recovery_outcomes_canonical,11,quality_flag,VARCHAR,1,0,quality flag,controlled
+recovery_outcomes_canonical,12,source_outcome_ids_json,JSON,1,0,source outcome ids json,controlled
+recovery_outcomes_canonical,13,evidence_ids_json,JSON,1,0,evidence ids json,controlled
+recovery_outcomes_canonical,14,created_at,VARCHAR,1,0,created at,controlled
+source_encounter_assignments,1,assignment_id,VARCHAR,1,1,assignment id,controlled
+source_encounter_assignments,2,source_file_id,VARCHAR,1,1,source file id,controlled
+source_encounter_assignments,3,encounter_id,VARCHAR,1,1,encounter id,controlled
+source_encounter_assignments,4,packet_id,VARCHAR,1,1,packet id,controlled
+source_encounter_assignments,5,assignment_method,VARCHAR,1,0,assignment method,controlled
+source_encounter_assignments,6,assignment_basis_json,VARCHAR,1,0,assignment basis json,controlled
+source_encounter_assignments,7,assignment_confidence,DOUBLE,1,0,assignment confidence,controlled
+source_encounter_assignments,8,is_primary,BOOLEAN,1,0,is primary,controlled
+source_encounter_assignments,9,created_at,VARCHAR,1,0,created at,controlled
+source_files,1,source_file_id,VARCHAR,1,1,source file id,controlled
+source_files,2,year,BIGINT,1,0,year,controlled
+source_files,3,acquisition_batch,VARCHAR,1,0,acquisition batch,controlled
+source_files,4,packet_id,VARCHAR,1,1,packet id,controlled
+source_files,5,patient_id,VARCHAR,1,1,patient id,controlled
+source_files,6,role,VARCHAR,1,0,role,controlled
+source_files,7,role_suffix,VARCHAR,1,0,role suffix,controlled
+source_files,8,sequence_label,VARCHAR,1,0,sequence label,controlled
+source_files,9,laterality_label,VARCHAR,1,0,laterality label,controlled
+source_files,10,timepoint_label,VARCHAR,1,0,timepoint label,controlled
+source_files,11,extension,VARCHAR,1,0,extension,controlled
+source_files,12,size_bytes,BIGINT,1,0,size bytes,controlled
+source_files,13,sha256,VARCHAR,1,0,sha256,controlled
+source_files,14,duplicate_group_id,VARCHAR,1,1,duplicate group id,controlled
+source_files,15,duplicate_count,BIGINT,1,0,duplicate count,controlled
+source_files,16,disposition,VARCHAR,1,0,disposition,controlled
+source_files,17,clinical_state,VARCHAR,1,0,clinical state,controlled
+source_files,18,image_width,BIGINT,1,0,image width,controlled
+source_files,19,image_height,BIGINT,1,0,image height,controlled
+source_files,20,pdf_pages,BIGINT,1,0,pdf pages,controlled
+source_files,21,parse_status,VARCHAR,1,0,parse status,controlled
+source_files,22,frozen_at,VARCHAR,1,0,frozen at,controlled
+spreadsheet_cell_evidence,1,spreadsheet_cell_evidence_id,VARCHAR,1,1,spreadsheet cell evidence id,controlled
+spreadsheet_cell_evidence,2,source_file_id,VARCHAR,1,1,source file id,controlled
+spreadsheet_cell_evidence,3,worksheet_alias,VARCHAR,1,0,worksheet alias,controlled
+spreadsheet_cell_evidence,4,source_row,INTEGER,1,0,source row,controlled
+spreadsheet_cell_evidence,5,cell_address,VARCHAR,1,0,cell address,controlled
+spreadsheet_cell_evidence,6,source_field,VARCHAR,1,0,source field,controlled
+spreadsheet_cell_evidence,7,original_value_sha256,VARCHAR,1,0,original value sha256,controlled
+spreadsheet_cell_evidence,8,field_type,VARCHAR,1,0,field type,controlled
+spreadsheet_cell_evidence,9,restricted_value_ref,VARCHAR,1,0,restricted value ref,controlled
+spreadsheet_cell_evidence,10,created_at,VARCHAR,1,0,created at,controlled
+staff_assignments,1,staff_assignment_id,VARCHAR,1,1,staff assignment id,controlled
+staff_assignments,2,encounter_id,VARCHAR,1,1,encounter id,controlled
+staff_assignments,3,source_record_key,VARCHAR,1,0,source record key,controlled
+staff_assignments,4,staff_id,VARCHAR,1,1,staff id,controlled
+staff_assignments,5,role,VARCHAR,1,0,role,controlled
+staff_assignments,6,start_time,VARCHAR,1,0,start time,controlled
+staff_assignments,7,evidence_ids_json,VARCHAR,1,0,evidence ids json,controlled
+staff_assignments,8,source_type,VARCHAR,1,0,source type,controlled
+staff_assignments,9,role_position,INTEGER,1,0,role position,controlled
+staff_assignments,10,linkage_status,VARCHAR,1,0,linkage status,controlled
+structured_fields,1,structured_field_id,VARCHAR,1,1,structured field id,controlled
+structured_fields,2,encounter_id,VARCHAR,1,1,encounter id,controlled
+structured_fields,3,entity_type,VARCHAR,1,0,entity type,controlled
+structured_fields,4,source_record_key,VARCHAR,1,0,source record key,controlled
+structured_fields,5,field_name,VARCHAR,1,0,field name,controlled
+structured_fields,6,value_type,VARCHAR,1,0,value type,controlled
+structured_fields,7,value_json,VARCHAR,1,0,value json,controlled
+structured_fields,8,value_text,VARCHAR,1,0,value text,controlled
+structured_fields,9,value_numeric,DOUBLE,1,0,value numeric,controlled
+structured_fields,10,value_boolean,BOOLEAN,1,0,value boolean,controlled
+structured_fields,11,source_file_ids_json,VARCHAR,1,0,source file ids json,controlled
+structured_fields,12,ocr_block_ids_json,VARCHAR,1,0,ocr block ids json,controlled
+structured_fields,13,evidence_ids_json,VARCHAR,1,0,evidence ids json,controlled
+supplement_match_ledger,1,registry_record_id,VARCHAR,1,1,registry record id,controlled
+supplement_match_ledger,2,source_file_id,VARCHAR,1,1,source file id,controlled
+supplement_match_ledger,3,worksheet_alias,VARCHAR,1,0,worksheet alias,controlled
+supplement_match_ledger,4,source_row,INTEGER,1,0,source row,controlled
+supplement_match_ledger,5,source_role,VARCHAR,1,0,source role,controlled
+supplement_match_ledger,6,registry_year,INTEGER,1,0,registry year,controlled
+supplement_match_ledger,7,encounter_id,VARCHAR,1,1,encounter id,controlled
+supplement_match_ledger,8,match_method,VARCHAR,1,0,match method,controlled
+supplement_match_ledger,9,match_score,DOUBLE,1,0,match score,controlled
+supplement_match_ledger,10,confidence_status,VARCHAR,1,0,confidence status,controlled
+supplement_match_ledger,11,candidate_count,INTEGER,1,0,candidate count,controlled
+supplement_match_ledger,12,exclusion_reason,VARCHAR,1,0,exclusion reason,controlled
+supplement_match_ledger,13,adjudication_cache_key,VARCHAR,1,0,adjudication cache key,controlled
+supplement_match_ledger,14,parent_record_id,VARCHAR,1,1,parent record id,controlled
+supplement_match_ledger,15,created_at,VARCHAR,1,0,created at,controlled
+vitals_long,1,vital_id,VARCHAR,1,1,vital id,controlled
+vitals_long,2,encounter_id,VARCHAR,1,1,encounter id,controlled
+vitals_long,3,source_file_id,VARCHAR,1,1,source file id,controlled
+vitals_long,4,monitor_code,VARCHAR,1,0,monitor code,controlled
+vitals_long,5,source_row,BIGINT,1,0,source row,controlled
+vitals_long,6,source_column,BIGINT,1,0,source column,controlled
+vitals_long,7,sequence_number,BIGINT,1,0,sequence number,controlled
+vitals_long,8,label_raw,VARCHAR,1,0,label raw,controlled
+vitals_long,9,concept_clean,VARCHAR,1,0,concept clean,controlled
+vitals_long,10,unit_raw,VARCHAR,1,0,unit raw,controlled
+vitals_long,11,unit_clean,VARCHAR,1,0,unit clean,controlled
+vitals_long,12,time_raw,VARCHAR,1,0,time raw,controlled
+vitals_long,13,time_local,VARCHAR,1,0,time local,controlled
+vitals_long,14,day_offset,BIGINT,1,0,day offset,controlled
+vitals_long,15,measurement_datetime,VARCHAR,1,0,measurement datetime,controlled
+vitals_long,16,datetime_is_inferred,BOOLEAN,1,0,datetime is inferred,controlled
+vitals_long,17,value_raw,VARCHAR,1,0,value raw,controlled
+vitals_long,18,value_numeric,DOUBLE,1,0,value numeric,controlled
+vitals_long,19,is_blank,BOOLEAN,1,0,is blank,controlled
+vitals_long,20,is_zero,BOOLEAN,1,0,is zero,controlled
+vitals_long,21,value_clean,DOUBLE,1,0,value clean,controlled
+vitals_long,22,quality_flag,VARCHAR,1,0,quality flag,controlled
+vitals_long,23,range_flag,VARCHAR,1,0,range flag,controlled
+vitals_long,24,primary_evidence_id,VARCHAR,1,1,primary evidence id,controlled
+vitals_long,25,created_at,VARCHAR,1,0,created at,controlled

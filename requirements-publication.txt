@@ -1,0 +1,5 @@
+matplotlib>=3.9,<4
+seaborn>=0.13,<1
+scipy>=1.14,<2
+statsmodels>=0.14,<1
+msoffcrypto-tool>=5.4,<6

@@ -1,0 +1,20 @@
+{
+  "dataset": "Thoracic Anesthesia Perioperative Data Warehouse",
+  "acronym": "TAPDW",
+  "version": "1.0",
+  "build_revision": 5,
+  "access_tier": "controlled_deidentified_patient_level",
+  "database_file": "data/TAPDW_v1.0.duckdb",
+  "database_bytes": 454045696,
+  "database_sha256": "BDEBE4C13DF55D7165FCA7950748237B02DEDDC0CD096A1E8D065A3E274854CB",
+  "expected_counts": {
+    "tables": 32,
+    "patients": 1651,
+    "encounters": 1775,
+    "encounter_features": 1775,
+    "vitals_long": 1490806,
+    "monitor_timepoints": 73902
+  },
+  "template_created_on": "2026-08-24",
+  "portal": "https://tapdw.periopdata.org"
+}

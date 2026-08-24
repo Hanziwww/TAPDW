@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+
+# Controlled patient-level data must never be committed.
+data/*.duckdb
+data/*.db
+data/*.parquet
+data/*.csv
+
+# Analysis outputs may contain row-level data.
+outputs/tables/*
+outputs/figures/*
+outputs/logs/*
+!outputs/tables/.gitkeep
+!outputs/figures/.gitkeep
+!outputs/logs/.gitkeep
