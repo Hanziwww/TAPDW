@@ -119,7 +119,6 @@ def build_data_descriptor() -> dict[str, Any]:
         "latex_warnings": warnings,
         "render": render,
         "draft_blockers": [
-            "GitHub repository URL placeholder remains",
             "controlled human-data sharing authorization remains to be confirmed",
         ],
         "generated_at": datetime.now().astimezone().isoformat(),

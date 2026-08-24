@@ -41,10 +41,9 @@ VERSION = "1.0"
 TARGET_BUILD_REVISION = 5
 MANUSCRIPT_PATIENTS = 1651
 MANUSCRIPT_ENCOUNTERS = 1775
+GITHUB_REPOSITORY_URL = "https://github.com/Hanziwww/TAPDW"
 
-PLACEHOLDERS = (
-    "GITHUB_CODE_REPOSITORY_URL",
-)
+PLACEHOLDER_NAMES = ("GITHUB_CODE_REPOSITORY_URL",)
 
 PUBLICATION_DIRS = (
     MANUSCRIPT_ROOT,
@@ -60,6 +59,22 @@ PUBLICATION_DIRS = (
 def _ensure_publication_layout() -> None:
     for directory in PUBLICATION_DIRS:
         directory.mkdir(parents=True, exist_ok=True)
+
+
+def _publication_placeholder_hits() -> list[str]:
+    text = "\n".join(
+        path.read_text(encoding="utf-8-sig", errors="ignore")
+        for root in (MANUSCRIPT_ROOT, REPOSITORY_ROOT)
+        for path in root.rglob("*")
+        if path.is_file()
+        and path.suffix.lower() in {".tex", ".md", ".cff", ".json"}
+        and "build" not in path.parts
+    )
+    return [
+        name
+        for name in PLACEHOLDER_NAMES
+        if f"[[{name}]]" in text or f"\\Placeholder{{{name}}}" in text
+    ]
 
 
 def _database_path(base: str) -> Path:
@@ -529,7 +544,7 @@ def export_publication_source_data(release: str = "TAPDW-1.0") -> dict[str, Any]
                 ) else "pending",
             },
             {"gate": "Institutional portal URL", "status": "pass"},
-            {"gate": "GitHub code repository URL", "status": "pending"},
+            {"gate": "GitHub code repository URL", "status": "pass"},
         ], ["gate", "status"])
     finally:
         connection.close()
@@ -753,7 +768,7 @@ def _validate_controlled_candidate(database: Path, root: Path) -> dict[str, Any]
         },
         {"gate": "Adjudicated corrections applied", "status": "pass" if corrections_applied else "pending"},
         {"gate": "Institutional portal URL", "status": "pass"},
-        {"gate": "GitHub code repository URL", "status": "pending"},
+        {"gate": "GitHub code repository URL", "status": "pass"},
     ], ["gate", "status"])
     return report
 
@@ -927,7 +942,7 @@ def prepare_public_repository_materials(candidate_database: Path) -> dict[str, A
 
     readme = f"""# TAPDW 1.0 controlled repository package
 
-TAPDW is a perioperative anesthesia dataset for thoracic surgery. The manuscript cohort contains {MANUSCRIPT_PATIENTS:,} patients and {MANUSCRIPT_ENCOUNTERS:,} surgical encounters. Patient-level data are hosted in the controlled repository maintained by the First Affiliated Hospital of Jinan University at https://tapdw.periopdata.org. Processing and plotting code will be released separately through GitHub.
+TAPDW is a perioperative anesthesia dataset for thoracic surgery. The manuscript cohort contains {MANUSCRIPT_PATIENTS:,} patients and {MANUSCRIPT_ENCOUNTERS:,} surgical encounters. Patient-level data are hosted in the controlled repository maintained by the First Affiliated Hospital of Jinan University at https://tapdw.periopdata.org. Processing, validation, feature-engineering and plotting code is available at {GITHUB_REPOSITORY_URL}.
 
 ## Portal contents
 
@@ -939,11 +954,11 @@ TAPDW is a perioperative anesthesia dataset for thoracic surgery. The manuscript
 
 ## Access policy
 
-Repository metadata and aggregate materials may be viewed on the portal. De-identified patient-level data require institutional approval, a research protocol, a data-security plan, and a signed data-use agreement. Requests are assessed under hospital data-access policy. Original source-document images, OCR text, identity mappings, unshifted dates, and raw model-audit material are not distributed. The code repository is governed separately through GitHub.
+Repository metadata and aggregate materials may be viewed on the portal. De-identified patient-level data require institutional approval, a research protocol, a data-security plan, and a signed data-use agreement. Requests are assessed under hospital data-access policy. Original source-document images, OCR text, identity mappings, unshifted dates, and raw model-audit material are not distributed. The code repository is governed separately through GitHub at {GITHUB_REPOSITORY_URL}.
 
 ## Draft status
 
-The current publication candidate is based on TAPDW 1.0 build revision 5. All 408 clinical review records have expert decisions recorded in the restricted audit ledger and applied to the governed release. Observed clinician-validation results are included in the versioned Figure 4 source data. The GitHub repository URL must be completed before submission.
+The current publication candidate is based on TAPDW 1.0 build revision 5. All 408 clinical review records have expert decisions recorded in the restricted audit ledger and applied to the governed release. Observed clinician-validation results are included in the versioned Figure 4 source data. The versioned code release is available at {GITHUB_REPOSITORY_URL}.
 
 ## Citation
 
@@ -954,7 +969,7 @@ The final dataset citation will identify the institutional portal record at http
         (REPOSITORY_ROOT / obsolete).unlink(missing_ok=True)
     atomic_write_text(REPOSITORY_ROOT / "ACCESS_TERMS.md", """# TAPDW access terms
 
-The First Affiliated Hospital of Jinan University hosts TAPDW patient-level data in a dedicated controlled repository at https://tapdw.periopdata.org. Repository metadata and aggregate materials may be available directly. Patient-level data require an approved application and signed institutional data-use agreement. Hospital data-access policy governs permitted users, security requirements, reuse, redistribution, international transfer, breach reporting, and deletion at project completion. Processing and plotting code will be released separately through GitHub.
+The First Affiliated Hospital of Jinan University hosts TAPDW patient-level data in a dedicated controlled repository at https://tapdw.periopdata.org. Repository metadata and aggregate materials may be available directly. Patient-level data require an approved application and signed institutional data-use agreement. Hospital data-access policy governs permitted users, security requirements, reuse, redistribution, international transfer, breach reporting, and deletion at project completion. Processing and plotting code is available at https://github.com/Hanziwww/TAPDW.
 
 Original source documents, raw OCR text, identity mappings, unshifted dates, secret keys, and raw model-audit records are not distributed.
 """)
@@ -963,6 +978,7 @@ message: "If you use TAPDW, please cite the Data Descriptor and institutional da
 title: "A perioperative anesthesia dataset for thoracic surgery"
 version: "1.0"
 url: "https://tapdw.periopdata.org"
+repository-code: "https://github.com/Hanziwww/TAPDW"
 authors:
   - family-names: "Ye"
     given-names: "Kaisheng"
@@ -1099,7 +1115,6 @@ def prepare_publication_release(
     )
     if not olv_exception_adjudication_complete:
         submission_blockers.append("OLV duration exceptions remain to be adjudicated")
-    submission_blockers.append("GitHub repository URL placeholder remains")
     submission_blockers.append("controlled human-data sharing authorization remains to be confirmed")
     candidate_manifest = {
         "database_name": DATABASE_NAME,
@@ -1129,9 +1144,10 @@ def prepare_publication_release(
     }
     atomic_write_json(controlled_root / "controlled_candidate_manifest.json", candidate_manifest)
 
+    unresolved_placeholders = [f"[[{item}]]" for item in _publication_placeholder_hits()]
     atomic_write_json(PUBLICATION_ROOT / "placeholders.json", {
-        "status": "blocking_final_submission",
-        "placeholders": [f"[[{item}]]" for item in PLACEHOLDERS],
+        "status": "resolved" if not unresolved_placeholders else "blocking_final_submission",
+        "placeholders": unresolved_placeholders,
     })
     write_csv(PUBLICATION_ROOT / "claim_evidence_ledger.csv", [
         "claim_id", "manuscript_location", "claim", "evidence_source", "status"
@@ -1163,8 +1179,8 @@ def prepare_publication_release(
         },
         {
             "claim_id": "C006", "manuscript_location": "Data Records; Data Availability; Code Availability",
-            "claim": "Patient-level data will be available through https://tapdw.periopdata.org and processing code through GitHub.",
-            "evidence_source": "https://tapdw.periopdata.org and hospital access policy; GitHub URL pending", "status": "portal_verified_code_repository_pending",
+            "claim": "Patient-level data are available by application through https://tapdw.periopdata.org and processing code through https://github.com/Hanziwww/TAPDW.",
+            "evidence_source": "https://tapdw.periopdata.org; https://github.com/Hanziwww/TAPDW; hospital access policy", "status": "verified_portal_and_code_repository",
         },
     ])
     _restrict_acl(RESTRICTED_PUBLICATION_ROOT)
@@ -1276,16 +1292,7 @@ def validate_submission_package(*, strict: bool = False) -> dict[str, Any]:
             if path.is_file() and "build" not in path.parts:
                 for finding in _scan_file_for_sensitive_tokens(path):
                     privacy_findings.append({"path": str(path.relative_to(PROJECT_ROOT)), "finding": finding})
-    # Placeholders are expected in the draft but block submission readiness.
-    placeholder_text = "\n".join(
-        path.read_text(encoding="utf-8-sig", errors="ignore")
-        for path in PUBLICATION_ROOT.rglob("*")
-        if path.is_file() and path.suffix.lower() in {".tex", ".md", ".cff", ".json"} and "build" not in path.parts
-    )
-    placeholder_hits = [
-        item for item in PLACEHOLDERS
-        if f"[[{item}]]" in placeholder_text or f"\\Placeholder{{{item}}}" in placeholder_text
-    ]
+    placeholder_hits = _publication_placeholder_hits()
     checks.append({"check": "public_artifact_privacy_scan", "passed": not privacy_findings, "findings": privacy_findings})
     checks.append({
         "check": "human_review_complete",
